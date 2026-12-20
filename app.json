@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "audiolibros-rn",
-    "slug": "audiolibros-rn",
+    "name": "texto-a-voz-rn",
+    "slug": "texto-a-voz-rn",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "audiolibrosrn",
+    "scheme": "textoavozrn",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
