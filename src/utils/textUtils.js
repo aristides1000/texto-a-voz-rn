@@ -67,6 +67,9 @@ export function cleanTextForTTS(rawText, { preserveFormatting = false } = {}) {
 
 export function prepareTextForSpeech(chunkText) {
   return stripEmojisAndMarkdown(chunkText)
+    .normalize('NFC') // Une vocal + tilde combinable (ej. e + U+0301 -> é)
+    .replace(/[\u0300-\u036f]/g, '') // Elimina diacríticos combinables sueltos que hayan quedado sin letra base
+    .replace(/[´`]/g, '') // Elimina acentos gráficos huérfanos
     .replace(/\$/g, '')
     .replace(/\s*(?:→|⇒|➜|➔|->)\s*/g, ' a ')
     .replace(/[<>]/g, ' ')

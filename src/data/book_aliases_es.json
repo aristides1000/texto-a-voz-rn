@@ -1,0 +1,4212 @@
+{
+  "1984": {
+    "en": "1984",
+    "es": "1984",
+    "aliases": [
+      "1984",
+      "Nineteen Eighty-Four",
+      "Mil novecientos ochenta y cuatro"
+    ],
+    "search_query": "1984 George Orwell filetype:pdf"
+  },
+  "a_christmas_carol": {
+    "en": "A Christmas Carol",
+    "es": "Cuento de Navidad",
+    "aliases": [
+      "Cuento de Navidad",
+      "Canción de Navidad"
+    ],
+    "search_query": "Cuento de Navidad filetype:pdf"
+  },
+  "a_connecticut_yankee_in_king_arthur_s_court": {
+    "en": "A Connecticut Yankee in King Arthur's Court",
+    "es": "Un yanqui en la corte del rey Arturo",
+    "aliases": [
+      "Un yanqui en la corte del rey Arturo"
+    ],
+    "search_query": "Un yanqui en la corte del rey Arturo filetype:pdf"
+  },
+  "a_history_of_new_york": {
+    "en": "A History of New York",
+    "es": "Historia de Nueva York",
+    "aliases": [
+      "Historia de Nueva York",
+      "La historia de Nueva York por Diedrich Knickerbocker"
+    ],
+    "search_query": "Historia de Nueva York filetype:pdf"
+  },
+  "a_little_princess": {
+    "en": "A Little Princess",
+    "es": "La princesita",
+    "aliases": [
+      "La princesita",
+      "Una pequeña princesa"
+    ],
+    "search_query": "La princesita filetype:pdf"
+  },
+  "a_midsummer_night_s_dream": {
+    "en": "A Midsummer Night's Dream",
+    "es": "El sueño de una noche de verano",
+    "aliases": [
+      "El sueño de una noche de verano",
+      "Sueño de una noche de verano"
+    ],
+    "search_query": "El sueño de una noche de verano filetype:pdf"
+  },
+  "a_portrait_of_the_artist_as_a_young_man": {
+    "en": "A Portrait of the Artist as a Young Man",
+    "es": "Retrato del artista adolescente",
+    "aliases": [
+      "Retrato del artista adolescente",
+      "Retrato del artista como joven"
+    ],
+    "search_query": "Retrato del artista adolescente filetype:pdf"
+  },
+  "a_princess_of_mars": {
+    "en": "A Princess of Mars",
+    "es": "Una princesa de Marte",
+    "aliases": [
+      "Una princesa de Marte",
+      "La princesa de Marte"
+    ],
+    "search_query": "Una princesa de Marte filetype:pdf"
+  },
+  "a_room_with_a_view": {
+    "en": "A Room with a View",
+    "es": "Una habitación con vistas",
+    "aliases": [
+      "Una habitación con vistas",
+      "Un cuarto con vista"
+    ],
+    "search_query": "Una habitación con vistas filetype:pdf"
+  },
+  "a_study_in_scarlet": {
+    "en": "A Study in Scarlet",
+    "es": "Estudio en escarlata",
+    "aliases": [
+      "Estudio en escarlata"
+    ],
+    "search_query": "Estudio en escarlata filetype:pdf"
+  },
+  "a_tale_of_two_cities": {
+    "en": "A Tale of Two Cities",
+    "es": "Historia de dos ciudades",
+    "aliases": [
+      "Historia de dos ciudades"
+    ],
+    "search_query": "Historia de dos ciudades filetype:pdf"
+  },
+  "ab_urbe_condita": {
+    "en": "Ab urbe condita",
+    "es": "Historia de Roma desde su fundación",
+    "aliases": [
+      "Historia de Roma desde su fundación",
+      "Ab urbe condita"
+    ],
+    "search_query": "Historia de Roma desde su fundación Livio filetype:pdf"
+  },
+  "adam_bede": {
+    "en": "Adam Bede",
+    "es": "Adam Bede",
+    "aliases": [
+      "Adam Bede"
+    ],
+    "search_query": "Adam Bede filetype:pdf"
+  },
+  "adventures_of_huckleberry_finn": {
+    "en": "Adventures of Huckleberry Finn",
+    "es": "Las aventuras de Huckleberry Finn",
+    "aliases": [
+      "Las aventuras de Huckleberry Finn",
+      "Aventuras de Huckleberry Finn",
+      "Huckleberry Finn"
+    ],
+    "search_query": "Las aventuras de Huckleberry Finn filetype:pdf"
+  },
+  "aeneis": {
+    "en": "Aeneis",
+    "es": "Eneida",
+    "aliases": [
+      "Eneida"
+    ],
+    "search_query": "Eneida filetype:pdf"
+  },
+  "agnes_grey": {
+    "en": "Agnes Grey",
+    "es": "Agnes Grey",
+    "aliases": [
+      "Agnes Grey"
+    ],
+    "search_query": "Agnes Grey filetype:pdf"
+  },
+  "alice_s_adventures_in_wonderland": {
+    "en": "Alice's Adventures in Wonderland",
+    "es": "Alicia en el país de las maravillas",
+    "aliases": [
+      "Alicia en el país de las maravillas",
+      "Las aventuras de Alicia en el país de las maravillas"
+    ],
+    "search_query": "Alicia en el país de las maravillas filetype:pdf"
+  },
+  "alice_s_adventures_in_wonderland_through_the_looking_glass": {
+    "en": "Alice's Adventures in Wonderland / Through the Looking Glass",
+    "es": "Alicia en el país de las maravillas y A través del espejo",
+    "aliases": [
+      "Alicia en el país de las maravillas y A través del espejo",
+      "Alicia en el país de las maravillas"
+    ],
+    "search_query": "Alicia en el país de las maravillas a través del espejo filetype:pdf"
+  },
+  "all_s_well_that_ends_well": {
+    "en": "All's Well That Ends Well",
+    "es": "A buen fin no hay mal tiempo",
+    "aliases": [
+      "A buen fin no hay mal tiempo",
+      "Todo está bien si acaba bien"
+    ],
+    "search_query": "A buen fin no hay mal tiempo filetype:pdf"
+  },
+  "allan_quatermain": {
+    "en": "Allan Quatermain",
+    "es": "Allan Quatermain",
+    "aliases": [
+      "Allan Quatermain",
+      "Las minas del rey Salomón 2"
+    ],
+    "search_query": "Allan Quatermain filetype:pdf"
+  },
+  "also_sprach_zarathustra": {
+    "en": "Thus Spoke Zarathustra",
+    "es": "Así habló Zaratustra",
+    "aliases": [
+      "Así habló Zaratustra",
+      "Así habló Zarathustra"
+    ],
+    "search_query": "Así habló Zaratustra filetype:pdf"
+  },
+  "animal_farm": {
+    "en": "Animal Farm",
+    "es": "Rebelión en la granja",
+    "aliases": [
+      "Rebelión en la granja",
+      "La granja de los animales"
+    ],
+    "search_query": "Rebelión en la granja filetype:pdf"
+  },
+  "anne_of_avonlea": {
+    "en": "Anne of Avonlea",
+    "es": "Ana de Avonlea",
+    "aliases": [
+      "Ana de Avonlea"
+    ],
+    "search_query": "Ana de Avonlea filetype:pdf"
+  },
+  "anne_of_green_gables": {
+    "en": "Anne of Green Gables",
+    "es": "Ana de las Tejas Verdes",
+    "aliases": [
+      "Ana de las Tejas Verdes",
+      "Ana la de Tejas Verdes"
+    ],
+    "search_query": "Ana de las Tejas Verdes filetype:pdf"
+  },
+  "anne_of_the_island": {
+    "en": "Anne of the Island",
+    "es": "Ana de la Isla",
+    "aliases": [
+      "Ana de la Isla",
+      "Ana la de Tejas Verdes 3: Ana de la isla"
+    ],
+    "search_query": "Ana de la Isla filetype:pdf"
+  },
+  "anne_s_house_of_dreams": {
+    "en": "Anne's House of Dreams",
+    "es": "La casa de los sueños de Ana",
+    "aliases": [
+      "La casa de los sueños de Ana",
+      "Ana y su casa de sueños"
+    ],
+    "search_query": "La casa de los sueños de Ana filetype:pdf"
+  },
+  "antony_and_cleopatra": {
+    "en": "Antony and Cleopatra",
+    "es": "Antonio y Cleopatra",
+    "aliases": [
+      "Antonio y Cleopatra"
+    ],
+    "search_query": "Antonio y Cleopatra filetype:pdf"
+  },
+  "as_a_man_thinketh": {
+    "en": "As a Man Thinketh",
+    "es": "Como el hombre piensa",
+    "aliases": [
+      "Como el hombre piensa",
+      "Así como el hombre piensa",
+      "Como piensa el hombre"
+    ],
+    "search_query": "Como piensa el hombre filetype:pdf"
+  },
+  "as_you_like_it": {
+    "en": "As You Like It",
+    "es": "Como gustéis",
+    "aliases": [
+      "Como gustéis",
+      "Como quieran"
+    ],
+    "search_query": "Como gustéis filetype:pdf"
+  },
+  "at_the_back_of_the_north_wind": {
+    "en": "At the Back of the North Wind",
+    "es": "Al dorso del viento del norte",
+    "aliases": [
+      "Al dorso del viento del norte",
+      "Detrás del viento del norte",
+      "Tras el viento del norte"
+    ],
+    "search_query": "Detrás del viento del norte filetype:pdf"
+  },
+  "ayesha": {
+    "en": "Ayesha: The Return of She",
+    "es": "Ayesha",
+    "aliases": [
+      "Ayesha",
+      "El retorno de Ella",
+      "Ayesha, el retorno de Ayesha"
+    ],
+    "search_query": "Ayesha filetype:pdf"
+  },
+  "babbitt": {
+    "en": "Babbitt",
+    "es": "Babbitt",
+    "aliases": [
+      "Babbitt"
+    ],
+    "search_query": "Babbitt filetype:pdf"
+  },
+  "barchester_towers": {
+    "en": "Barchester Towers",
+    "es": "Las torres de Barchester",
+    "aliases": [
+      "Las torres de Barchester",
+      "Barchester Towers"
+    ],
+    "search_query": "Las torres de Barchester filetype:pdf"
+  },
+  "barnaby_rudge": {
+    "en": "Barnaby Rudge",
+    "es": "Barnaby Rudge",
+    "aliases": [
+      "Barnaby Rudge"
+    ],
+    "search_query": "Barnaby Rudge filetype:pdf"
+  },
+  "basil": {
+    "en": "Basil",
+    "es": "Basil",
+    "aliases": [
+      "Basil"
+    ],
+    "search_query": "Basil Wilkie Collins filetype:pdf"
+  },
+  "baum_s_american_fairy_tales": {
+    "en": "Baum's American Fairy Tales",
+    "es": "Cuentos de hadas americanos de Baum",
+    "aliases": [
+      "Cuentos de hadas americanos de Baum",
+      "Cuentos de hadas americanos"
+    ],
+    "search_query": "Cuentos de hadas americanos de Baum filetype:pdf"
+  },
+  "black_beauty": {
+    "en": "Black Beauty",
+    "es": "Bellezas Negras",
+    "aliases": [
+      "Bellezas Negras",
+      "Black Beauty",
+      "El potro negro"
+    ],
+    "search_query": "Bellezas Negras filetype:pdf"
+  },
+  "black_jack": {
+    "en": "Black Jack",
+    "es": "Black Jack",
+    "aliases": [
+      "Black Jack"
+    ],
+    "search_query": "Black Jack filetype:pdf"
+  },
+  "bleak_house": {
+    "en": "Bleak House",
+    "es": "Casa desolada",
+    "aliases": [
+      "Casa desolada",
+      "Casa sombría"
+    ],
+    "search_query": "Casa desolada filetype:pdf"
+  },
+  "brave_new_world": {
+    "en": "Brave New World",
+    "es": "Un mundo feliz",
+    "aliases": [
+      "Un mundo feliz"
+    ],
+    "search_query": "Un mundo feliz filetype:pdf"
+  },
+  "burning_daylight": {
+    "en": "Burning Daylight",
+    "es": "A fuego lento",
+    "aliases": [
+      "A fuego lento",
+      "Burning Daylight",
+      "El fulgor del día"
+    ],
+    "search_query": "A fuego lento Jack London filetype:pdf"
+  },
+  "burya": {
+    "en": "The Tempest",
+    "es": "La tempestad",
+    "aliases": [
+      "La tempestad"
+    ],
+    "search_query": "La tempestad filetype:pdf"
+  },
+  "candide": {
+    "en": "Candide",
+    "es": "Cándido",
+    "aliases": [
+      "Cándido",
+      "Cándido o el optimismo"
+    ],
+    "search_query": "Cándido filetype:pdf"
+  },
+  "captains_courageous": {
+    "en": "Captains Courageous",
+    "es": "Capitanes intrépidos",
+    "aliases": [
+      "Capitanes intrépidos"
+    ],
+    "search_query": "Capitanes intrépidos filetype:pdf"
+  },
+  "carmilla": {
+    "en": "Carmilla",
+    "es": "Carmilla",
+    "aliases": [
+      "Carmilla"
+    ],
+    "search_query": "Carmilla filetype:pdf"
+  },
+  "chronicles_of_avonlea": {
+    "en": "Chronicles of Avonlea",
+    "es": "Crónicas de Avonlea",
+    "aliases": [
+      "Crónicas de Avonlea"
+    ],
+    "search_query": "Crónicas de Avonlea filetype:pdf"
+  },
+  "cleopatra": {
+    "en": "Cleopatra",
+    "es": "Cleopatra",
+    "aliases": [
+      "Cleopatra"
+    ],
+    "search_query": "Cleopatra Rider Haggard filetype:pdf"
+  },
+  "coloring_books_for_adults_christmas_mandalas": {
+    "en": "Coloring Books for Adults - Christmas Mandalas",
+    "es": "Libros para colorear para adultos - Mandalas de Navidad",
+    "aliases": [
+      "Libros para colorear para adultos - Mandalas de Navidad",
+      "Mandalas de Navidad"
+    ],
+    "search_query": "Mandalas de Navidad para colorear adultos filetype:pdf"
+  },
+  "commentarii_de_bello_gallico_et_de_bello_civili": {
+    "en": "Commentaries on the Gallic War and the Civil War",
+    "es": "Comentarios sobre la guerra de las Galias y la guerra civil",
+    "aliases": [
+      "Comentarios sobre la guerra de las Galias y la guerra civil",
+      "La guerra de las Galias",
+      "Comentarios de la guerra de las Galias"
+    ],
+    "search_query": "Comentarios sobre la guerra de las Galias filetype:pdf"
+  },
+  "confessions": {
+    "en": "Confessions",
+    "es": "Confesiones",
+    "aliases": [
+      "Confesiones"
+    ],
+    "search_query": "Confesiones filetype:pdf"
+  },
+  "coriolanus": {
+    "en": "Coriolanus",
+    "es": "Coriolano",
+    "aliases": [
+      "Coriolano"
+    ],
+    "search_query": "Coriolano filetype:pdf"
+  },
+  "cranford": {
+    "en": "Cranford",
+    "es": "Cranford",
+    "aliases": [
+      "Cranford"
+    ],
+    "search_query": "Cranford filetype:pdf"
+  },
+  "crime_and_punishment": {
+    "en": "Crime and Punishment",
+    "es": "Crimen y castigo",
+    "aliases": [
+      "Crimen y castigo"
+    ],
+    "search_query": "Crimen y castigo filetype:pdf"
+  },
+  "cymbeline": {
+    "en": "Cymbeline",
+    "es": "Cimbelino",
+    "aliases": [
+      "Cimbelino"
+    ],
+    "search_query": "Cimbelino filetype:pdf"
+  },
+  "daddy_long_legs": {
+    "en": "Daddy-Long-Legs",
+    "es": "Papaíto Piernas Largas",
+    "aliases": [
+      "Papaíto Piernas Largas",
+      "Papáíto Piernas Largas",
+      "Papá Piernas Largas"
+    ],
+    "search_query": "Papaíto Piernas Largas filetype:pdf"
+  },
+  "david_balfour": {
+    "en": "David Balfour",
+    "es": "David Balfour",
+    "aliases": [
+      "David Balfour",
+      "Secuestrado II: David Balfour"
+    ],
+    "search_query": "David Balfour filetype:pdf"
+  },
+  "david_copperfield": {
+    "en": "David Copperfield",
+    "es": "David Copperfield",
+    "aliases": [
+      "David Copperfield",
+      "David Copperfield. Historia personal, experiencias, creaciones y observaciones de David Copperfield el joven"
+    ],
+    "search_query": "David Copperfield filetype:pdf"
+  },
+  "de_la_democratie_en_amerique": {
+    "en": "Democracy in America",
+    "es": "La democracia en América",
+    "aliases": [
+      "La democracia en América"
+    ],
+    "search_query": "La democracia en América filetype:pdf"
+  },
+  "de_rerum_natura": {
+    "en": "On the Nature of Things",
+    "es": "De la naturaleza de las cosas",
+    "aliases": [
+      "De la naturaleza de las cosas",
+      "Sobre la naturaleza de las cosas"
+    ],
+    "search_query": "De la naturaleza de las cosas filetype:pdf"
+  },
+  "dead_men_s_money": {
+    "en": "Dead Men's Money",
+    "es": "El dinero de los muertos",
+    "aliases": [
+      "El dinero de los muertos"
+    ],
+    "search_query": "El dinero de los muertos filetype:pdf"
+  },
+  "death_comes_for_the_archbishop": {
+    "en": "Death Comes for the Archbishop",
+    "es": "La muerte le sienta al arzobispo",
+    "aliases": [
+      "La muerte le sienta al arzobispo",
+      "La muerte llega para el arzobispo"
+    ],
+    "search_query": "La muerte le sienta al arzobispo filetype:pdf"
+  },
+  "decamerone": {
+    "en": "The Decameron",
+    "es": "Decamerón",
+    "aliases": [
+      "Decamerón",
+      "Decamerone"
+    ],
+    "search_query": "Decamerón filetype:pdf"
+  },
+  "der_antichrist": {
+    "en": "The Antichrist",
+    "es": "El anticristo",
+    "aliases": [
+      "El anticristo",
+      "Maldición sobre el cristianismo"
+    ],
+    "search_query": "El anticristo filetype:pdf"
+  },
+  "der_proce": {
+    "en": "The Trial",
+    "es": "El proceso",
+    "aliases": [
+      "El proceso"
+    ],
+    "search_query": "El proceso filetype:pdf"
+  },
+  "der_ritt_der_walkuren": {
+    "en": "The Ride of the Valkyries",
+    "es": "La cabalgata de las valquirias",
+    "aliases": [
+      "La cabalgata de las valquirias"
+    ],
+    "search_query": "La cabalgata de las valquirias filetype:pdf"
+  },
+  "desert_gold": {
+    "en": "Desert Gold",
+    "es": "Oro del desierto",
+    "aliases": [
+      "Oro del desierto"
+    ],
+    "search_query": "Oro del desierto filetype:pdf"
+  },
+  "design_manual_for_roads_and_bridges": {
+    "en": "Design Manual for Roads and Bridges",
+    "es": "Manual de diseño para carreteras y puentes",
+    "aliases": [
+      "Manual de diseño para carreteras y puentes"
+    ],
+    "search_query": "Manual de diseño para carreteras y puentes filetype:pdf"
+  },
+  "dialogues_concerning_natural_religion": {
+    "en": "Dialogues Concerning Natural Religion",
+    "es": "Diálogos sobre la religión natural",
+    "aliases": [
+      "Diálogos sobre la religión natural"
+    ],
+    "search_query": "Diálogos sobre la religión natural filetype:pdf"
+  },
+  "die_verwandlung": {
+    "en": "The Metamorphosis",
+    "es": "La metamorfosis",
+    "aliases": [
+      "La metamorfosis",
+      "La transformación"
+    ],
+    "search_query": "La metamorfosis filetype:pdf"
+  },
+  "do_it_for_me_please": {
+    "en": "Do It for Me, Please!",
+    "es": "¡Hazlo por mí, por favor!",
+    "aliases": [
+      "¡Hazlo por mí, por favor!"
+    ],
+    "search_query": "Hazlo por mi por favor filetype:pdf"
+  },
+  "dombey_and_son": {
+    "en": "Dombey and Son",
+    "es": "Dombey e hijo",
+    "aliases": [
+      "Dombey e hijo",
+      "Dombey y su hijo"
+    ],
+    "search_query": "Dombey e hijo filetype:pdf"
+  },
+  "don_quijote_de_la_mancha": {
+    "en": "Don Quixote",
+    "es": "Don Quijote de la Mancha",
+    "aliases": [
+      "Don Quijote de la Mancha",
+      "El ingenioso hidalgo don Quijote de la Mancha"
+    ],
+    "search_query": "Don Quijote de la Mancha filetype:pdf"
+  },
+  "donnegan": {
+    "en": "Donnegan",
+    "es": "Donnegan",
+    "aliases": [
+      "Donnegan"
+    ],
+    "search_query": "Donnegan filetype:pdf"
+  },
+  "dorothy_and_the_wizard_in_oz": {
+    "en": "Dorothy and the Wizard in Oz",
+    "es": "Dorothy y el mago en Oz",
+    "aliases": [
+      "Dorothy y el mago en Oz"
+    ],
+    "search_query": "Dorothy y el mago en Oz filetype:pdf"
+  },
+  "dracula": {
+    "en": "Dracula",
+    "es": "Drácula",
+    "aliases": [
+      "Drácula"
+    ],
+    "search_query": "Drácula filetype:pdf"
+  },
+  "dracula_s_guest_and_other_weird_stories": {
+    "en": "Dracula's Guest and Other Weird Stories",
+    "es": "El invitado de Drácula",
+    "aliases": [
+      "El invitado de Drácula",
+      "El invitado de Dracula y otros cuentos extraños"
+    ],
+    "search_query": "El invitado de Drácula filetype:pdf"
+  },
+  "dracula_sign_of_four": {
+    "en": "Dracula / Sign of Four",
+    "es": "Drácula / El signo de los cuatro",
+    "aliases": [
+      "Drácula / El signo de los cuatro"
+    ],
+    "search_query": "Drácula El signo de los cuatro filetype:pdf"
+  },
+  "dream_days": {
+    "en": "Dream Days",
+    "es": "Días de sueños",
+    "aliases": [
+      "Días de sueños",
+      "Dias de sueño"
+    ],
+    "search_query": "Días de sueños filetype:pdf"
+  },
+  "du_cote_de_chez_swann": {
+    "en": "Swann's Way",
+    "es": "Por el camino de Swann",
+    "aliases": [
+      "Por el camino de Swann",
+      "Por la parte de Swann"
+    ],
+    "search_query": "Por el camino de Swann filetype:pdf"
+  },
+  "dubliners": {
+    "en": "Dubliners",
+    "es": "Dublineses",
+    "aliases": [
+      "Dublineses"
+    ],
+    "search_query": "Dublineses filetype:pdf"
+  },
+  "dune": {
+    "en": "Dune",
+    "es": "Dune",
+    "aliases": [
+      "Dune",
+      "Duna"
+    ],
+    "search_query": "Dune filetype:pdf"
+  },
+  "eight_cousins": {
+    "en": "Eight Cousins",
+    "es": "Ocho primos",
+    "aliases": [
+      "Ocho primos",
+      "Tía Hill y sus sobrinos"
+    ],
+    "search_query": "Ocho primos filetype:pdf"
+  },
+  "el_dorado": {
+    "en": "El Dorado",
+    "es": "El Dorado",
+    "aliases": [
+      "El Dorado"
+    ],
+    "search_query": "El Dorado Emma Orczy filetype:pdf"
+  },
+  "emily_climbs": {
+    "en": "Emily Climbs",
+    "es": "Emily sube la cuesta",
+    "aliases": [
+      "Emily sube la cuesta",
+      "Los ascensos de Emily"
+    ],
+    "search_query": "Emily sube la cuesta filetype:pdf"
+  },
+  "emily_of_new_moon": {
+    "en": "Emily of New Moon",
+    "es": "Emily, la de New Moon",
+    "aliases": [
+      "Emily, la de New Moon",
+      "Emily de New Moon"
+    ],
+    "search_query": "Emily, la de New Moon filetype:pdf"
+  },
+  "emily_s_quest": {
+    "en": "Emily's Quest",
+    "es": "La búsqueda de Emily",
+    "aliases": [
+      "La búsqueda de Emily",
+      "Emily busca su destino"
+    ],
+    "search_query": "La búsqueda de Emily filetype:pdf"
+  },
+  "emma": {
+    "en": "Emma",
+    "es": "Emma",
+    "aliases": [
+      "Emma"
+    ],
+    "search_query": "Emma filetype:pdf"
+  },
+  "en_attendant_godot": {
+    "en": "Waiting for Godot",
+    "es": "Esperando a Godot",
+    "aliases": [
+      "Esperando a Godot"
+    ],
+    "search_query": "Esperando a Godot filetype:pdf"
+  },
+  "erewhon": {
+    "en": "Erewhon",
+    "es": "Erewhon",
+    "aliases": [
+      "Erewhon"
+    ],
+    "search_query": "Erewhon filetype:pdf"
+  },
+  "eric_brighteyes": {
+    "en": "Eric Brighteyes",
+    "es": "Eric ojos brillantes",
+    "aliases": [
+      "Eric ojos brillantes",
+      "Eric Brighteyes"
+    ],
+    "search_query": "Eric ojos brillantes filetype:pdf"
+  },
+  "erling_the_bold": {
+    "en": "Erling the Bold",
+    "es": "Erling el Valiente",
+    "aliases": [
+      "Erling el Valiente",
+      "Erling the Bold"
+    ],
+    "search_query": "Erling el Valiente filetype:pdf"
+  },
+  "essais": {
+    "en": "Essays",
+    "es": "Ensayos",
+    "aliases": [
+      "Ensayos"
+    ],
+    "search_query": "Ensayos Montaigne filetype:pdf"
+  },
+  "esther_waters_a_novel": {
+    "en": "Esther Waters",
+    "es": "Esther Waters",
+    "aliases": [
+      "Esther Waters"
+    ],
+    "search_query": "Esther Waters filetype:pdf"
+  },
+  "ethan_frome": {
+    "en": "Ethan Frome",
+    "es": "Ethan Frome",
+    "aliases": [
+      "Ethan Frome"
+    ],
+    "search_query": "Ethan Frome filetype:pdf"
+  },
+  "eugenics_and_other_evils": {
+    "en": "Eugenics and Other Evils",
+    "es": "Eugenesia y otros males",
+    "aliases": [
+      "Eugenesia y otros males"
+    ],
+    "search_query": "Eugenesia y otros males filetype:pdf"
+  },
+  "eugenie_grandet": {
+    "en": "Eugénie Grandet",
+    "es": "Eugenia Grandet",
+    "aliases": [
+      "Eugenia Grandet"
+    ],
+    "search_query": "Eugenia Grandet filetype:pdf"
+  },
+  "evelina": {
+    "en": "Evelina",
+    "es": "Evelina",
+    "aliases": [
+      "Evelina",
+      "Evelina, o el ingreso de una joven en el mundo"
+    ],
+    "search_query": "Evelina filetype:pdf"
+  },
+  "fables": {
+    "en": "Fables",
+    "es": "Fábulas de La Fontaine",
+    "aliases": [
+      "Fábulas de La Fontaine",
+      "Fábulas"
+    ],
+    "search_query": "Fábulas de La Fontaine filetype:pdf"
+  },
+  "fahrenheit_451": {
+    "en": "Fahrenheit 451",
+    "es": "Fahrenheit 451",
+    "aliases": [
+      "Fahrenheit 451"
+    ],
+    "search_query": "Fahrenheit 451 filetype:pdf"
+  },
+  "falkner": {
+    "en": "Falkner",
+    "es": "Falkner",
+    "aliases": [
+      "Falkner"
+    ],
+    "search_query": "Falkner filetype:pdf"
+  },
+  "faust": {
+    "en": "Faust",
+    "es": "Fausto",
+    "aliases": [
+      "Fausto"
+    ],
+    "search_query": "Fausto filetype:pdf"
+  },
+  "financial_audit": {
+    "en": "Financial audit",
+    "es": "Auditoría financiera",
+    "aliases": [
+      "Auditoría financiera"
+    ],
+    "search_query": "Auditoría financiera filetype:pdf"
+  },
+  "five_children_and_it": {
+    "en": "Five Children and It",
+    "es": "Cinco niños y esto",
+    "aliases": [
+      "Cinco niños y esto",
+      "El cetro de la arena",
+      "Los cinco chicos y el aladino"
+    ],
+    "search_query": "Cinco niños y esto filetype:pdf"
+  },
+  "flatland": {
+    "en": "Flatland",
+    "es": "Planilandia",
+    "aliases": [
+      "Planilandia",
+      "Planilandia: Una novela de muchas dimensiones"
+    ],
+    "search_query": "Planilandia filetype:pdf"
+  },
+  "flood_insurance_study": {
+    "en": "Flood insurance study",
+    "es": "Estudio de seguro contra inundaciones",
+    "aliases": [
+      "Estudio de seguro contra inundaciones"
+    ],
+    "search_query": "Estudio de seguro contra inundaciones filetype:pdf"
+  },
+  "flower_fables": {
+    "en": "Flower Fables",
+    "es": "Fábulas de flores",
+    "aliases": [
+      "Fábulas de flores"
+    ],
+    "search_query": "Fábulas de flores filetype:pdf"
+  },
+  "framley_parsonage": {
+    "en": "Framley Parsonage",
+    "es": "La rectoría de Framley",
+    "aliases": [
+      "La rectoría de Framley",
+      "Framley Parsonage"
+    ],
+    "search_query": "La rectoría de Framley filetype:pdf"
+  },
+  "frankenstein": {
+    "en": "Frankenstein",
+    "es": "Frankenstein",
+    "aliases": [
+      "Frankenstein",
+      "Frankenstein o el moderno Prometeo"
+    ],
+    "search_query": "Frankenstein filetype:pdf"
+  },
+  "frankenstein_or_the_modern_prometheus": {
+    "en": "Frankenstein; or, The Modern Prometheus",
+    "es": "Frankenstein o el moderno Prometeo",
+    "aliases": [
+      "Frankenstein o el moderno Prometeo",
+      "Frankenstein"
+    ],
+    "search_query": "Frankenstein o el moderno Prometeo filetype:pdf"
+  },
+  "gigolo": {
+    "en": "Gigolo",
+    "es": "Gigoló",
+    "aliases": [
+      "Gigoló",
+      "Gigolo"
+    ],
+    "search_query": "Gigoló Edna Ferber filetype:pdf"
+  },
+  "gitanjali_song_offerings": {
+    "en": "Gitanjali",
+    "es": "Gitanjali",
+    "aliases": [
+      "Gitanjali",
+      "Ofrenda lírica"
+    ],
+    "search_query": "Gitanjali Rabindranath Tagore filetype:pdf"
+  },
+  "glinda_of_oz": {
+    "en": "Glinda of Oz",
+    "es": "Glinda de Oz",
+    "aliases": [
+      "Glinda de Oz"
+    ],
+    "search_query": "Glinda de Oz filetype:pdf"
+  },
+  "godfrey_of_bulloigne": {
+    "en": "Godfrey of Bulloigne",
+    "es": "Jerusalén libertada",
+    "aliases": [
+      "Jerusalén libertada",
+      "Godfrey of Bulloigne"
+    ],
+    "search_query": "Jerusalén libertada filetype:pdf"
+  },
+  "goldsmith_s_the_vicar_of_wakefield": {
+    "en": "The Vicar of Wakefield",
+    "es": "El vicario de Wakefield",
+    "aliases": [
+      "El vicario de Wakefield"
+    ],
+    "search_query": "El vicario de Wakefield filetype:pdf"
+  },
+  "gone_with_the_wind": {
+    "en": "Gone with the Wind",
+    "es": "Lo que el viento se llevó",
+    "aliases": [
+      "Lo que el viento se llevó"
+    ],
+    "search_query": "Lo que el viento se llevó filetype:pdf"
+  },
+  "gorin_no_sho": {
+    "en": "The Book of Five Rings",
+    "es": "El libro de los cinco anillos",
+    "aliases": [
+      "El libro de los cinco anillos",
+      "Gorin no sho"
+    ],
+    "search_query": "El libro de los cinco anillos filetype:pdf"
+  },
+  "great_astronomers": {
+    "en": "Great Astronomers",
+    "es": "Grandes astrónomos",
+    "aliases": [
+      "Grandes astrónomos"
+    ],
+    "search_query": "Grandes astrónomos filetype:pdf"
+  },
+  "great_britain": {
+    "en": "Great Britain",
+    "es": "Gran Bretaña",
+    "aliases": [
+      "Gran Bretaña"
+    ],
+    "search_query": "Gran Bretaña filetype:pdf"
+  },
+  "great_expectations": {
+    "en": "Great Expectations",
+    "es": "Grandes esperanzas",
+    "aliases": [
+      "Grandes esperanzas"
+    ],
+    "search_query": "Grandes esperanzas filetype:pdf"
+  },
+  "greenmantle": {
+    "en": "Greenmantle",
+    "es": "Greenmantle",
+    "aliases": [
+      "Greenmantle"
+    ],
+    "search_query": "Greenmantle filetype:pdf"
+  },
+  "gullivar_of_mars": {
+    "en": "Gullivar of Mars",
+    "es": "Gullivar de Marte",
+    "aliases": [
+      "Gullivar de Marte",
+      "Teniente Gullivar de Marte"
+    ],
+    "search_query": "Gullivar de Marte filetype:pdf"
+  },
+  "gulliver_s_travels": {
+    "en": "Gulliver's Travels",
+    "es": "Los viajes de Gulliver",
+    "aliases": [
+      "Los viajes de Gulliver",
+      "Viajes de Gulliver"
+    ],
+    "search_query": "Los viajes de Gulliver filetype:pdf"
+  },
+  "hamlet": {
+    "en": "Hamlet",
+    "es": "Hamlet",
+    "aliases": [
+      "Hamlet"
+    ],
+    "search_query": "Hamlet filetype:pdf"
+  },
+  "handwriting_practice_paper": {
+    "en": "Handwriting Practice Paper",
+    "es": "Papel de práctica de escritura a mano",
+    "aliases": [
+      "Papel de práctica de escritura a mano"
+    ],
+    "search_query": "Papel de práctica de escritura a mano filetype:pdf"
+  },
+  "hans_andersen_s_fairy_tales": {
+    "en": "Hans Andersen's Fairy Tales",
+    "es": "Cuentos de Hans Christian Andersen",
+    "aliases": [
+      "Cuentos de Hans Christian Andersen",
+      "Cuentos de Andersen",
+      "Fábulas y cuentos de Hans Christian Andersen"
+    ],
+    "search_query": "Cuentos de Hans Christian Andersen filetype:pdf"
+  },
+  "hard_times": {
+    "en": "Hard Times",
+    "es": "Tiempos difíciles",
+    "aliases": [
+      "Tiempos difíciles"
+    ],
+    "search_query": "Tiempos difíciles filetype:pdf"
+  },
+  "harry_potter_and_the_chamber_of_secrets": {
+    "en": "Harry Potter and the Chamber of Secrets",
+    "es": "Harry Potter y la cámara secreta",
+    "aliases": [
+      "Harry Potter y la cámara secreta"
+    ],
+    "search_query": "Harry Potter y la cámara secreta filetype:pdf"
+  },
+  "harry_potter_and_the_philosopher_s_stone": {
+    "en": "Harry Potter and the Philosopher's Stone",
+    "es": "Harry Potter y la piedra filosofal",
+    "aliases": [
+      "Harry Potter y la piedra filosofal"
+    ],
+    "search_query": "Harry Potter y la piedra filosofal filetype:pdf"
+  },
+  "harry_potter_and_the_prisoner_of_azkaban": {
+    "en": "Harry Potter and the Prisoner of Azkaban",
+    "es": "Harry Potter y el prisionero de Azkaban",
+    "aliases": [
+      "Harry Potter y el prisionero de Azkaban"
+    ],
+    "search_query": "Harry Potter y el prisionero de Azkaban filetype:pdf"
+  },
+  "hearing_on_code_of_fair_practices_and_competition": {
+    "en": "Hearing on code of fair practices and competition",
+    "es": "Audiencia sobre el código de prácticas leales y competencia",
+    "aliases": [
+      "Audiencia sobre el código de prácticas leales y competencia"
+    ],
+    "search_query": "Audiencia sobre el código de prácticas leales y competencia filetype:pdf"
+  },
+  "heart_of_darkness": {
+    "en": "Heart of Darkness",
+    "es": "El corazón de las tinieblas",
+    "aliases": [
+      "El corazón de las tinieblas",
+      "Corazón de tinieblas"
+    ],
+    "search_query": "El corazón de las tinieblas filetype:pdf"
+  },
+  "hedda_gabler": {
+    "en": "Hedda Gabler",
+    "es": "Hedda Gabler",
+    "aliases": [
+      "Hedda Gabler"
+    ],
+    "search_query": "Hedda Gabler filetype:pdf"
+  },
+  "heidi": {
+    "en": "Heidi",
+    "es": "Heidi",
+    "aliases": [
+      "Heidi",
+      "Heidi de los Alpes"
+    ],
+    "search_query": "Heidi filetype:pdf"
+  },
+  "helen_of_troy": {
+    "en": "Helen of Troy",
+    "es": "Helena de Troya",
+    "aliases": [
+      "Helena de Troya"
+    ],
+    "search_query": "Helena de Troya filetype:pdf"
+  },
+  "henry_iv_part_1": {
+    "en": "Henry IV, Part 1",
+    "es": "Enrique IV, parte 1",
+    "aliases": [
+      "Enrique IV, parte 1",
+      "Enrique IV (Primera parte)"
+    ],
+    "search_query": "Enrique IV, parte 1 filetype:pdf"
+  },
+  "henry_iv_part_2": {
+    "en": "Henry IV, Part 2",
+    "es": "Enrique IV, parte 2",
+    "aliases": [
+      "Enrique IV, parte 2",
+      "Enrique IV (Segunda parte)"
+    ],
+    "search_query": "Enrique IV, parte 2 filetype:pdf"
+  },
+  "henry_v": {
+    "en": "Henry V",
+    "es": "Enrique V",
+    "aliases": [
+      "Enrique V"
+    ],
+    "search_query": "Enrique V filetype:pdf"
+  },
+  "henry_v_adaptation": {
+    "en": "Henry V",
+    "es": "Enrique V",
+    "aliases": [
+      "Enrique V"
+    ],
+    "search_query": "Enrique V filetype:pdf"
+  },
+  "henry_vi_part_1": {
+    "en": "Henry VI, Part 1",
+    "es": "Enrique VI, parte 1",
+    "aliases": [
+      "Enrique VI, parte 1",
+      "Enrique VI (Primera parte)"
+    ],
+    "search_query": "Enrique VI, parte 1 filetype:pdf"
+  },
+  "henry_vi_part_2": {
+    "en": "Henry VI, Part 2",
+    "es": "Enrique VI, parte 2",
+    "aliases": [
+      "Enrique VI, parte 2",
+      "Enrique VI (Segunda parte)"
+    ],
+    "search_query": "Enrique VI, parte 2 filetype:pdf"
+  },
+  "henry_vi_part_3": {
+    "en": "Henry VI, Part 3",
+    "es": "Enrique VI, parte 3",
+    "aliases": [
+      "Enrique VI, parte 3",
+      "Enrique VI (Tercera parte)"
+    ],
+    "search_query": "Enrique VI, parte 3 filetype:pdf"
+  },
+  "henry_viii": {
+    "en": "Henry VIII",
+    "es": "Enrique VIII",
+    "aliases": [
+      "Enrique VIII"
+    ],
+    "search_query": "Enrique VIII filetype:pdf"
+  },
+  "heretics": {
+    "en": "Heretics",
+    "es": "Herejes",
+    "aliases": [
+      "Herejes"
+    ],
+    "search_query": "Herejes filetype:pdf"
+  },
+  "herland": {
+    "en": "Herland",
+    "es": "En la tierra de ellas",
+    "aliases": [
+      "En la tierra de ellas",
+      "La tierra de ellas",
+      "Herland"
+    ],
+    "search_query": "En la tierra de ellas filetype:pdf"
+  },
+  "het_achterhuis": {
+    "en": "The Diary of a Young Girl",
+    "es": "El diario de Ana Frank",
+    "aliases": [
+      "El diario de Ana Frank",
+      "La casa de atrás"
+    ],
+    "search_query": "El diario de Ana Frank filetype:pdf"
+  },
+  "his_last_bow_8_stories": {
+    "en": "His Last Bow",
+    "es": "Su última reverencia",
+    "aliases": [
+      "Su última reverencia",
+      "Su último saludo"
+    ],
+    "search_query": "Su última reverencia filetype:pdf"
+  },
+  "houghton_mifflin_science_california": {
+    "en": "Houghton Mifflin Science California",
+    "es": "Houghton Mifflin Science California",
+    "aliases": [
+      "Houghton Mifflin Science California"
+    ],
+    "search_query": "Houghton Mifflin Science California filetype:pdf"
+  },
+  "hound_of_the_baskervilles": {
+    "en": "The Hound of the Baskervilles",
+    "es": "El sabueso de los Baskerville",
+    "aliases": [
+      "El sabueso de los Baskerville",
+      "El perro de los Baskerville"
+    ],
+    "search_query": "El sabueso de los Baskerville filetype:pdf"
+  },
+  "howards_end": {
+    "en": "Howards End",
+    "es": "Regreso a Howards End",
+    "aliases": [
+      "Regreso a Howards End",
+      "La mansión Howards End"
+    ],
+    "search_query": "Regreso a Howards End filetype:pdf"
+  },
+  "hudibras": {
+    "en": "Hudibras",
+    "es": "Hudibras",
+    "aliases": [
+      "Hudibras"
+    ],
+    "search_query": "Hudibras filetype:pdf"
+  },
+  "huntingtower": {
+    "en": "Huntingtower",
+    "es": "Huntingtower",
+    "aliases": [
+      "Huntingtower"
+    ],
+    "search_query": "Huntingtower filetype:pdf"
+  },
+  "i_malavoglia_di_giovanni_verga": {
+    "en": "The House by the Medlar Tree",
+    "es": "Los Malavoglia",
+    "aliases": [
+      "Los Malavoglia",
+      "La casa de la malva"
+    ],
+    "search_query": "Los Malavoglia filetype:pdf"
+  },
+  "i_promessi_sposi": {
+    "en": "The Betrothed",
+    "es": "Los novios",
+    "aliases": [
+      "Los novios",
+      "I promessi sposi"
+    ],
+    "search_query": "Los novios Alessandro Manzoni filetype:pdf"
+  },
+  "i_will_repay": {
+    "en": "I Will Repay",
+    "es": "Yo pagaré",
+    "aliases": [
+      "Yo pagaré"
+    ],
+    "search_query": "Yo pagare Emma Orczy filetype:pdf"
+  },
+  "idle_thoughts_of_an_idle_fellow": {
+    "en": "Idle Thoughts of an Idle Fellow",
+    "es": "Pensamientos ociosos de un vago",
+    "aliases": [
+      "Pensamientos ociosos de un vago",
+      "Pensamientos ociosos de un ocioso"
+    ],
+    "search_query": "Pensamientos ociosos de un vago filetype:pdf"
+  },
+  "il_paradiso": {
+    "en": "Paradiso",
+    "es": "Paraíso (La Divina Comedia)",
+    "aliases": [
+      "Paraíso (La Divina Comedia)",
+      "Paraíso",
+      "El paraíso",
+      "La Divina Comedia: Paraíso"
+    ],
+    "search_query": "Paraiso Dante filetype:pdf"
+  },
+  "il_purgatorio": {
+    "en": "Purgatorio",
+    "es": "Purgatorio",
+    "aliases": [
+      "Purgatorio"
+    ],
+    "search_query": "Purgatorio filetype:pdf"
+  },
+  "im_westen_nichts_neues": {
+    "en": "All Quiet on the Western Front",
+    "es": "Sin novedad en el frente",
+    "aliases": [
+      "Sin novedad en el frente"
+    ],
+    "search_query": "Sin novedad en el frente filetype:pdf"
+  },
+  "imitation_of_christ": {
+    "en": "The Imitation of Christ",
+    "es": "Imitación de Cristo",
+    "aliases": [
+      "Imitación de Cristo",
+      "La imitación de Cristo"
+    ],
+    "search_query": "Imitacion de Cristo filetype:pdf"
+  },
+  "in_search_of_the_unknown": {
+    "en": "In Search of the Unknown",
+    "es": "En busca de lo desconocido",
+    "aliases": [
+      "En busca de lo desconocido"
+    ],
+    "search_query": "En busca de lo desconocido Robert W Chambers filetype:pdf"
+  },
+  "in_the_days_of_the_comet": {
+    "en": "In the Days of the Comet",
+    "es": "En los días del cometa",
+    "aliases": [
+      "En los días del cometa"
+    ],
+    "search_query": "En los días del cometa filetype:pdf"
+  },
+  "incidents_in_the_life_of_a_slave_girl": {
+    "en": "Incidents in the Life of a Slave Girl",
+    "es": "Incidentes en la vida de una esclava",
+    "aliases": [
+      "Incidentes en la vida de una esclava"
+    ],
+    "search_query": "Incidentes en la vida de una esclava filetype:pdf"
+  },
+  "inferno": {
+    "en": "Inferno",
+    "es": "Inferno (La Divina Comedia)",
+    "aliases": [
+      "Inferno (La Divina Comedia)",
+      "Inferno",
+      "Infierno",
+      "La Divina Comedia: Infierno"
+    ],
+    "search_query": "Infierno Dante filetype:pdf"
+  },
+  "ivanhoe": {
+    "en": "Ivanhoe",
+    "es": "Ivanhoe",
+    "aliases": [
+      "Ivanhoe",
+      "Ivanhoe, el heroe el salvador"
+    ],
+    "search_query": "Ivanhoe filetype:pdf"
+  },
+  "jack_and_jill": {
+    "en": "Jack and Jill",
+    "es": "Jack y Jill",
+    "aliases": [
+      "Jack y Jill"
+    ],
+    "search_query": "Jack y Jill Louisa May Alcott filetype:pdf"
+  },
+  "jacob_s_room": {
+    "en": "Jacob's Room",
+    "es": "El cuarto de Jacob",
+    "aliases": [
+      "El cuarto de Jacob",
+      "La habitación de Jacob"
+    ],
+    "search_query": "El cuarto de Jacob filetype:pdf"
+  },
+  "james_and_the_giant_peach": {
+    "en": "James and the Giant Peach",
+    "es": "James y el melocotón gigante",
+    "aliases": [
+      "James y el melocotón gigante",
+      "Jim y el durazno gigante"
+    ],
+    "search_query": "James y el melocotón gigante filetype:pdf"
+  },
+  "jane_eyre": {
+    "en": "Jane Eyre",
+    "es": "Jane Eyre",
+    "aliases": [
+      "Jane Eyre"
+    ],
+    "search_query": "Jane Eyre filetype:pdf"
+  },
+  "jane_s_fighting_ships": {
+    "en": "Jane's Fighting Ships",
+    "es": "Jane's Fighting Ships",
+    "aliases": [
+      "Jane's Fighting Ships",
+      "Buques de combate de Jane"
+    ],
+    "search_query": "Janes Fighting Ships filetype:pdf"
+  },
+  "japanese_fairy_tales": {
+    "en": "Japanese Fairy Tales",
+    "es": "Cuentos de hadas japoneses",
+    "aliases": [
+      "Cuentos de hadas japoneses",
+      "Cuentos populares japoneses"
+    ],
+    "search_query": "Cuentos de hadas japoneses filetype:pdf"
+  },
+  "jennie_gerhardt": {
+    "en": "Jennie Gerhardt",
+    "es": "Jennie Gerhardt",
+    "aliases": [
+      "Jennie Gerhardt"
+    ],
+    "search_query": "Jennie Gerhardt filetype:pdf"
+  },
+  "jenseits_von_gut_und_bose": {
+    "en": "Beyond Good and Evil",
+    "es": "Más allá del bien y del mal",
+    "aliases": [
+      "Más allá del bien y del mal"
+    ],
+    "search_query": "Más allá del bien y del mal filetype:pdf"
+  },
+  "jewels_of_gwahlur": {
+    "en": "Jewels of Gwahlur",
+    "es": "Las joyas de Gwahlur",
+    "aliases": [
+      "Las joyas de Gwahlur",
+      "El colmillo del dios oscuro"
+    ],
+    "search_query": "Las joyas de Gwahlur filetype:pdf"
+  },
+  "jo_s_boys": {
+    "en": "Jo's Boys",
+    "es": "Los muchachos de Jo",
+    "aliases": [
+      "Los muchachos de Jo",
+      "Los muchachos de Jo: Continuación de Hombre pequeño"
+    ],
+    "search_query": "Los muchachos de Jo filetype:pdf"
+  },
+  "john_barleycorn": {
+    "en": "John Barleycorn",
+    "es": "John Barleycorn",
+    "aliases": [
+      "John Barleycorn",
+      "Memorias de un alcohólico"
+    ],
+    "search_query": "John Barleycorn filetype:pdf"
+  },
+  "john_burnet_of_barnes": {
+    "en": "John Burnet of Barnes",
+    "es": "John Burnet de Barnes",
+    "aliases": [
+      "John Burnet de Barnes",
+      "John Burnet of Barnes"
+    ],
+    "search_query": "John Burnet de Barnes filetype:pdf"
+  },
+  "john_thorndyke_s_cases": {
+    "en": "John Thorndyke's Cases",
+    "es": "Los casos de John Thorndyke",
+    "aliases": [
+      "Los casos de John Thorndyke"
+    ],
+    "search_query": "Los casos de John Thorndyke filetype:pdf"
+  },
+  "journal": {
+    "en": "Journal",
+    "es": "Diario",
+    "aliases": [
+      "Diario"
+    ],
+    "search_query": "Diario M. Clemons filetype:pdf"
+  },
+  "journal_your_travels": {
+    "en": "Journal Your Travels",
+    "es": "Registra tus viajes",
+    "aliases": [
+      "Registra tus viajes",
+      "Journal Your Travels"
+    ],
+    "search_query": "Registra tus viajes filetype:pdf"
+  },
+  "journals_of_the_legislative_assembly_of_the_province_of_ontario": {
+    "en": "Journals of the Legislative Assembly of the Province of Ontario",
+    "es": "Diarios de la Asamblea Legislativa de la Provincia de Ontario",
+    "aliases": [
+      "Diarios de la Asamblea Legislativa de la Provincia de Ontario"
+    ],
+    "search_query": "Diarios de la Asamblea Legislativa de la Provincia de Ontario filetype:pdf"
+  },
+  "joy_of_cooking": {
+    "en": "Joy of Cooking",
+    "es": "El placer de la cocina",
+    "aliases": [
+      "El placer de la cocina",
+      "Joy of Cooking"
+    ],
+    "search_query": "El placer de la cocina filetype:pdf"
+  },
+  "jude_the_obscure": {
+    "en": "Jude the Obscure",
+    "es": "Jude el oscuro",
+    "aliases": [
+      "Jude el oscuro"
+    ],
+    "search_query": "Jude el oscuro filetype:pdf"
+  },
+  "julius_caesar": {
+    "en": "Julius Caesar",
+    "es": "Julio César",
+    "aliases": [
+      "Julio César"
+    ],
+    "search_query": "Julio César filetype:pdf"
+  },
+  "jurgen": {
+    "en": "Jurgen",
+    "es": "Jurgen",
+    "aliases": [
+      "Jurgen"
+    ],
+    "search_query": "Jurgen James Branch Cabell filetype:pdf"
+  },
+  "just_so_stories": {
+    "en": "Just So Stories",
+    "es": "Cuentos así",
+    "aliases": [
+      "Cuentos así",
+      "Así fue"
+    ],
+    "search_query": "Cuentos así filetype:pdf"
+  },
+  "justine": {
+    "en": "Justine",
+    "es": "Justine o los infortunios de la virtud",
+    "aliases": [
+      "Justine o los infortunios de la virtud",
+      "Justine"
+    ],
+    "search_query": "Justine o los infortunios de la virtud filetype:pdf"
+  },
+  "juvenilia_volume_i_illustrated": {
+    "en": "Juvenilia - Volume I Illustrated",
+    "es": "Juvenilia: Volumen I",
+    "aliases": [
+      "Juvenilia: Volumen I",
+      "Obras juveniles Volumen I"
+    ],
+    "search_query": "Juvenilia Volumen I filetype:pdf"
+  },
+  "juvenilia_volume_iii": {
+    "en": "Juvenilia - Volume III",
+    "es": "Juvenilia: Volumen III",
+    "aliases": [
+      "Juvenilia: Volumen III",
+      "Obras juveniles Volumen III"
+    ],
+    "search_query": "Juvenilia Volumen III filetype:pdf"
+  },
+  "k": {
+    "en": "K.",
+    "es": "K.",
+    "aliases": [
+      "K."
+    ],
+    "search_query": "K. Mary Roberts Rinehart filetype:pdf"
+  },
+  "kangaroo_illustrated": {
+    "en": "Kangaroo",
+    "es": "Canguro",
+    "aliases": [
+      "Canguro"
+    ],
+    "search_query": "Canguro filetype:pdf"
+  },
+  "kazaki": {
+    "en": "The Cossacks",
+    "es": "Los cosacos",
+    "aliases": [
+      "Los cosacos"
+    ],
+    "search_query": "Los cosacos filetype:pdf"
+  },
+  "kenilworth": {
+    "en": "Kenilworth",
+    "es": "Kenilworth",
+    "aliases": [
+      "Kenilworth"
+    ],
+    "search_query": "Kenilworth filetype:pdf"
+  },
+  "kidnapped": {
+    "en": "Kidnapped",
+    "es": "Secuestrado",
+    "aliases": [
+      "Secuestrado",
+      "Las aventuras de David Balfour",
+      "El rapto"
+    ],
+    "search_query": "Secuestrado filetype:pdf"
+  },
+  "kids_sketch_book": {
+    "en": "Kids Sketch Book",
+    "es": "Libro de bocetos para niños",
+    "aliases": [
+      "Libro de bocetos para niños"
+    ],
+    "search_query": "Libro de bocetos para niños filetype:pdf"
+  },
+  "kilmeny_of_the_orchard": {
+    "en": "Kilmeny of the Orchard",
+    "es": "Kilmeny del huerto",
+    "aliases": [
+      "Kilmeny del huerto"
+    ],
+    "search_query": "Kilmeny del huerto filetype:pdf"
+  },
+  "kim": {
+    "en": "Kim",
+    "es": "Kim",
+    "aliases": [
+      "Kim",
+      "Kim de la India"
+    ],
+    "search_query": "Kim filetype:pdf"
+  },
+  "kinder_und_hausmarchen": {
+    "en": "Children's and Household Tales",
+    "es": "Cuentos de la infancia y del hogar",
+    "aliases": [
+      "Cuentos de la infancia y del hogar",
+      "Cuentos de hadas de los Hermanos Grimm",
+      "Cuentos infantiles y hogareños"
+    ],
+    "search_query": "Cuentos de la infancia y del hogar filetype:pdf"
+  },
+  "king_john": {
+    "en": "King John",
+    "es": "El rey Juan",
+    "aliases": [
+      "El rey Juan",
+      "Rey Juan"
+    ],
+    "search_query": "El rey Juan filetype:pdf"
+  },
+  "king_lear": {
+    "en": "King Lear",
+    "es": "El rey Lear",
+    "aliases": [
+      "El rey Lear",
+      "Rey Lear"
+    ],
+    "search_query": "El rey Lear filetype:pdf"
+  },
+  "king_solomon_s_mines": {
+    "en": "King Solomon's Mines",
+    "es": "Las minas del rey Salomón",
+    "aliases": [
+      "Las minas del rey Salomón"
+    ],
+    "search_query": "Las minas del rey Salomón filetype:pdf"
+  },
+  "kodeks_pracy": {
+    "en": "Labour Code of Poland",
+    "es": "Código de Trabajo de Polonia",
+    "aliases": [
+      "Código de Trabajo de Polonia",
+      "Código Laboral de Polonia"
+    ],
+    "search_query": "Código de Trabajo de Polonia filetype:pdf"
+  },
+  "kritik_der_reinen_vernunft": {
+    "en": "Critique of Pure Reason",
+    "es": "Crítica de la razón pura",
+    "aliases": [
+      "Crítica de la razón pura"
+    ],
+    "search_query": "Crítica de la razón pura filetype:pdf"
+  },
+  "l_etranger": {
+    "en": "The Outsider",
+    "es": "El extranjero",
+    "aliases": [
+      "El extranjero"
+    ],
+    "search_query": "El extranjero filetype:pdf"
+  },
+  "la_chartreuse_de_parme": {
+    "en": "The Charterhouse of Parma",
+    "es": "La cartuja de Parma",
+    "aliases": [
+      "La cartuja de Parma"
+    ],
+    "search_query": "La cartuja de Parma filetype:pdf"
+  },
+  "la_dame_aux_camelias_novel": {
+    "en": "The Lady of the Camellias",
+    "es": "La Dama de las Camelias",
+    "aliases": [
+      "La Dama de las Camelias"
+    ],
+    "search_query": "La Dama de las Camelias filetype:pdf"
+  },
+  "la_divina_commedia": {
+    "en": "The Divine Comedy",
+    "es": "La Divina Comedia",
+    "aliases": [
+      "La Divina Comedia"
+    ],
+    "search_query": "La Divina Comedia filetype:pdf"
+  },
+  "la_pere_goriot": {
+    "en": "Father Goriot",
+    "es": "Papá Goriot",
+    "aliases": [
+      "Papá Goriot",
+      "Père Goriot"
+    ],
+    "search_query": "Papá Goriot filetype:pdf"
+  },
+  "la_poetica": {
+    "en": "Poetics",
+    "es": "Poética",
+    "aliases": [
+      "Poética",
+      "La poética"
+    ],
+    "search_query": "Poética filetype:pdf"
+  },
+  "la_tulipe_noire": {
+    "en": "The Black Tulip",
+    "es": "El tulipán negro",
+    "aliases": [
+      "El tulipán negro",
+      "La tualipa negra"
+    ],
+    "search_query": "El tulipán negro filetype:pdf"
+  },
+  "lady_chatterley_s_lover": {
+    "en": "Lady Chatterley's Lover",
+    "es": "El amante de Lady Chatterley",
+    "aliases": [
+      "El amante de Lady Chatterley"
+    ],
+    "search_query": "El amante de Lady Chatterley filetype:pdf"
+  },
+  "lady_susan": {
+    "en": "Lady Susan",
+    "es": "Lady Susan",
+    "aliases": [
+      "Lady Susan"
+    ],
+    "search_query": "Lady Susan filetype:pdf"
+  },
+  "laws_etc": {
+    "en": "Laws, etc",
+    "es": "Leyes, etc.",
+    "aliases": [
+      "Leyes, etc."
+    ],
+    "search_query": "Leyes, etc. filetype:pdf"
+  },
+  "le_avventure_di_pinocchio": {
+    "en": "The Adventures of Pinocchio",
+    "es": "Las aventuras de Pinocho",
+    "aliases": [
+      "Las aventuras de Pinocho",
+      "Pinocho"
+    ],
+    "search_query": "Las aventuras de Pinocho filetype:pdf"
+  },
+  "le_comte_de_monte_cristo": {
+    "en": "The Count of Monte Cristo",
+    "es": "El conde de Montecristo",
+    "aliases": [
+      "El conde de Montecristo"
+    ],
+    "search_query": "El conde de Montecristo filetype:pdf"
+  },
+  "le_cote_de_guermantes": {
+    "en": "The Guermantes Way",
+    "es": "El lado de Guermantes",
+    "aliases": [
+      "El lado de Guermantes",
+      "Por el camino de Guermantes"
+    ],
+    "search_query": "Por el camino de Guermantes filetype:pdf"
+  },
+  "le_morte_d_arthur": {
+    "en": "Le Morte d'Arthur",
+    "es": "La muerte de Arturo",
+    "aliases": [
+      "La muerte de Arturo",
+      "Le Morte d'Arthur"
+    ],
+    "search_query": "La muerte de Arturo filetype:pdf"
+  },
+  "le_petit_prince": {
+    "en": "The Little Prince",
+    "es": "El principito",
+    "aliases": [
+      "El principito"
+    ],
+    "search_query": "El principito filetype:pdf"
+  },
+  "le_rouge_et_le_noir": {
+    "en": "The Red and the Black",
+    "es": "Rojo y negro",
+    "aliases": [
+      "Rojo y negro",
+      "El rojo y el negro"
+    ],
+    "search_query": "Rojo y negro filetype:pdf"
+  },
+  "le_tour_du_monde_en_quatre_vingts_jours": {
+    "en": "Around the World in Eighty Days",
+    "es": "La vuelta al mundo en ochenta días",
+    "aliases": [
+      "La vuelta al mundo en ochenta días"
+    ],
+    "search_query": "La vuelta al mundo en ochenta días filetype:pdf"
+  },
+  "le_vicomte_de_bragelonne_ou_dix_ans_plus_tard": {
+    "en": "The Vicomte de Bragelonne",
+    "es": "El vizconde de Bragelonne",
+    "aliases": [
+      "El vizconde de Bragelonne",
+      "Diez años después"
+    ],
+    "search_query": "El vizconde de Bragelonne filetype:pdf"
+  },
+  "leaves_of_grass": {
+    "en": "Leaves of Grass",
+    "es": "Hojas de hierba",
+    "aliases": [
+      "Hojas de hierba"
+    ],
+    "search_query": "Hojas de hierba filetype:pdf"
+  },
+  "ledger_book": {
+    "en": "Ledger Book",
+    "es": "Libro mayor",
+    "aliases": [
+      "Libro mayor",
+      "Ledger Book"
+    ],
+    "search_query": "Libro mayor filetype:pdf"
+  },
+  "les_fleurs_du_mal": {
+    "en": "The Flowers of Evil",
+    "es": "Las flores del mal",
+    "aliases": [
+      "Las flores del mal",
+      "Les Fleurs du mal"
+    ],
+    "search_query": "Las flores del mal filetype:pdf"
+  },
+  "les_miserables": {
+    "en": "Les Misérables",
+    "es": "Los miserables",
+    "aliases": [
+      "Los miserables"
+    ],
+    "search_query": "Los miserables filetype:pdf"
+  },
+  "les_trois_mousquetaires": {
+    "en": "The Three Musketeers",
+    "es": "Los tres mosqueteros",
+    "aliases": [
+      "Los tres mosqueteros"
+    ],
+    "search_query": "Los tres mosqueteros filetype:pdf"
+  },
+  "lilith": {
+    "en": "Lilith",
+    "es": "Lilith",
+    "aliases": [
+      "Lilith"
+    ],
+    "search_query": "Lilith filetype:pdf"
+  },
+  "little_dorrit": {
+    "en": "Little Dorrit",
+    "es": "La pequeña Dorrit",
+    "aliases": [
+      "La pequeña Dorrit",
+      "Pequeña Dorrit"
+    ],
+    "search_query": "La pequeña Dorrit filetype:pdf"
+  },
+  "little_lord_fauntleroy": {
+    "en": "Little Lord Fauntleroy",
+    "es": "El pequeño lord",
+    "aliases": [
+      "El pequeño lord",
+      "Lord Fauntleroy"
+    ],
+    "search_query": "El pequeño lord filetype:pdf"
+  },
+  "little_men": {
+    "en": "Little Men",
+    "es": "Hombreoncitos",
+    "aliases": [
+      "Hombreoncitos",
+      "Peques",
+      "Aquellos hombrecitos"
+    ],
+    "search_query": "Hombreoncitos filetype:pdf"
+  },
+  "little_women": {
+    "en": "Little Women",
+    "es": "Mujercitas",
+    "aliases": [
+      "Mujercitas"
+    ],
+    "search_query": "Mujercitas filetype:pdf"
+  },
+  "lives": {
+    "en": "Parallel Lives",
+    "es": "Vidas paralelas",
+    "aliases": [
+      "Vidas paralelas",
+      "Vidas"
+    ],
+    "search_query": "Vidas paralelas filetype:pdf"
+  },
+  "lord_jim": {
+    "en": "Lord Jim",
+    "es": "Lord Jim",
+    "aliases": [
+      "Lord Jim"
+    ],
+    "search_query": "Lord Jim filetype:pdf"
+  },
+  "lorna_doone": {
+    "en": "Lorna Doone",
+    "es": "Lorna Doone",
+    "aliases": [
+      "Lorna Doone"
+    ],
+    "search_query": "Lorna Doone filetype:pdf"
+  },
+  "love_eternal": {
+    "en": "Love Eternal",
+    "es": "Amor eterno",
+    "aliases": [
+      "Amor eterno"
+    ],
+    "search_query": "Amor eterno filetype:pdf"
+  },
+  "love_insurance": {
+    "en": "Love Insurance",
+    "es": "Seguro de amor",
+    "aliases": [
+      "Seguro de amor",
+      "Love Insurance"
+    ],
+    "search_query": "Seguro de amor filetype:pdf"
+  },
+  "love_s_labour_s_lost": {
+    "en": "Love's Labour's Lost",
+    "es": "Trabajos de amor perdidos",
+    "aliases": [
+      "Trabajos de amor perdidos",
+      "Penas de amor perdidas"
+    ],
+    "search_query": "Trabajos de amor perdidos filetype:pdf"
+  },
+  "macbeth": {
+    "en": "Macbeth",
+    "es": "Macbeth",
+    "aliases": [
+      "Macbeth",
+      "La tragedia de Macbeth"
+    ],
+    "search_query": "Macbeth filetype:pdf"
+  },
+  "madame_bovary": {
+    "en": "Madame Bovary",
+    "es": "Madame Bovary",
+    "aliases": [
+      "Madame Bovary"
+    ],
+    "search_query": "Madame Bovary filetype:pdf"
+  },
+  "manifest_der_kommunistischen_partei": {
+    "en": "The Communist Manifesto",
+    "es": "Manifiesto del Partido Comunista",
+    "aliases": [
+      "Manifiesto del Partido Comunista",
+      "El manifiesto comunista"
+    ],
+    "search_query": "Manifiesto del Partido Comunista filetype:pdf"
+  },
+  "mansfield_park": {
+    "en": "Mansfield Park",
+    "es": "Mansfield Park",
+    "aliases": [
+      "Mansfield Park",
+      "El parque Mansfield"
+    ],
+    "search_query": "Mansfield Park filetype:pdf"
+  },
+  "maze_puzzle_book": {
+    "en": "Maze Puzzle Book",
+    "es": "Libro de pasatiempos de laberintos",
+    "aliases": [
+      "Libro de pasatiempos de laberintos",
+      "Maze Puzzle Book"
+    ],
+    "search_query": "Libro de pasatiempos de laberintos filetype:pdf"
+  },
+  "mazes_for_kids": {
+    "en": "Mazes for Kids",
+    "es": "Laberintos para niños",
+    "aliases": [
+      "Laberintos para niños",
+      "Mazes for Kids"
+    ],
+    "search_query": "Laberintos para niños filetype:pdf"
+  },
+  "measure_for_measure": {
+    "en": "Measure for Measure",
+    "es": "Medida por medida",
+    "aliases": [
+      "Medida por medida"
+    ],
+    "search_query": "Medida por medida filetype:pdf"
+  },
+  "meditations": {
+    "en": "Meditations",
+    "es": "Meditaciones",
+    "aliases": [
+      "Meditaciones",
+      "Meditaciones de Marco Aurelio"
+    ],
+    "search_query": "Meditaciones filetype:pdf"
+  },
+  "memoirs_of_sherlock_holmes_11_stories": {
+    "en": "Memoirs of Sherlock Holmes",
+    "es": "Memorias de Sherlock Holmes",
+    "aliases": [
+      "Memorias de Sherlock Holmes"
+    ],
+    "search_query": "Memorias de Sherlock Holmes filetype:pdf"
+  },
+  "metamorfosi": {
+    "en": "Metamorphoses",
+    "es": "Las metamorfosis",
+    "aliases": [
+      "Las metamorfosis",
+      "Metamorfosis"
+    ],
+    "search_query": "Las metamorfosis filetype:pdf"
+  },
+  "metamorphoses": {
+    "en": "Metamorphoses",
+    "es": "Las metamorfosis",
+    "aliases": [
+      "Las metamorfosis",
+      "Metamorfosis"
+    ],
+    "search_query": "Las metamorfosis filetype:pdf"
+  },
+  "moby_dick": {
+    "en": "Moby-Dick",
+    "es": "Moby Dick",
+    "aliases": [
+      "Moby Dick",
+      "Moby-Dick"
+    ],
+    "search_query": "Moby Dick filetype:pdf"
+  },
+  "moll_flanders": {
+    "en": "Moll Flanders",
+    "es": "Moll Flanders",
+    "aliases": [
+      "Moll Flanders",
+      "Las fortuna y adversidades de la famosa Moll Flanders"
+    ],
+    "search_query": "Moll Flanders filetype:pdf"
+  },
+  "moonfleet": {
+    "en": "Moonfleet",
+    "es": "Moonfleet",
+    "aliases": [
+      "Moonfleet"
+    ],
+    "search_query": "Moonfleet filetype:pdf"
+  },
+  "mosses_from_an_old_manse": {
+    "en": "Mosses from an Old Manse",
+    "es": "Musgos de una vieja vicaría",
+    "aliases": [
+      "Musgos de una vieja vicaría"
+    ],
+    "search_query": "Musgos de una vieja vicaría filetype:pdf"
+  },
+  "mr_standfast": {
+    "en": "Mr. Standfast",
+    "es": "Mr. Standfast",
+    "aliases": [
+      "Mr. Standfast"
+    ],
+    "search_query": "Mr. Standfast filetype:pdf"
+  },
+  "mrs_dalloway": {
+    "en": "Mrs. Dalloway",
+    "es": "La señora Dalloway",
+    "aliases": [
+      "La señora Dalloway",
+      "Mrs. Dalloway"
+    ],
+    "search_query": "La señora Dalloway filetype:pdf"
+  },
+  "much_ado_about_nothing": {
+    "en": "Much Ado About Nothing",
+    "es": "Mucho ruido y pocas nueces",
+    "aliases": [
+      "Mucho ruido y pocas nueces"
+    ],
+    "search_query": "Mucho ruido y pocas nueces filetype:pdf"
+  },
+  "my_antonia": {
+    "en": "My Ántonia",
+    "es": "Mi Ántonia",
+    "aliases": [
+      "Mi Ántonia",
+      "My Ántonia"
+    ],
+    "search_query": "Mi Ántonia filetype:pdf"
+  },
+  "my_bondage_and_my_freedom": {
+    "en": "My Bondage and My Freedom",
+    "es": "Mi esclavitud y mi libertad",
+    "aliases": [
+      "Mi esclavitud y mi libertad"
+    ],
+    "search_query": "Mi esclavitud y mi libertad filetype:pdf"
+  },
+  "nada_the_lily": {
+    "en": "Nada the Lily",
+    "es": "Nada la azucena",
+    "aliases": [
+      "Nada la azucena",
+      "Nada the Lily"
+    ],
+    "search_query": "Nada la azucena filetype:pdf"
+  },
+  "narrative_of_the_life_of_frederick_douglass": {
+    "en": "Narrative of the Life of Frederick Douglass, an American Slave",
+    "es": "Narración de la vida de Frederick Douglass",
+    "aliases": [
+      "Narración de la vida de Frederick Douglass",
+      "Vida de Frederick Douglass"
+    ],
+    "search_query": "Narración de la vida de Frederick Douglass filetype:pdf"
+  },
+  "news_from_nowhere_or_an_epoch_of_rest_being_some_chapters_from_a_utopian_romance": {
+    "en": "News from Nowhere",
+    "es": "Noticias de ninguna parte",
+    "aliases": [
+      "Noticias de ninguna parte",
+      "Noticias de ninguna parte o una era de reposo"
+    ],
+    "search_query": "Noticias de ninguna parte filetype:pdf"
+  },
+  "nicomachean_ethics": {
+    "en": "Nicomachean Ethics",
+    "es": "Ética nicomáquea",
+    "aliases": [
+      "Ética nicomáquea",
+      "Ética a Nicómaco"
+    ],
+    "search_query": "Ética nicomáquea filetype:pdf"
+  },
+  "niebla": {
+    "en": "Niebla",
+    "es": "Niebla",
+    "aliases": [
+      "Niebla"
+    ],
+    "search_query": "Niebla filetype:pdf"
+  },
+  "night_and_day": {
+    "en": "Night and Day",
+    "es": "Noche y día",
+    "aliases": [
+      "Noche y día"
+    ],
+    "search_query": "Noche y día filetype:pdf"
+  },
+  "no_name": {
+    "en": "No Name",
+    "es": "Sin nombre",
+    "aliases": [
+      "Sin nombre",
+      "No Name"
+    ],
+    "search_query": "Sin nombre filetype:pdf"
+  },
+  "no_thoroughfare": {
+    "en": "No Thoroughfare",
+    "es": "Sin salida",
+    "aliases": [
+      "Sin salida",
+      "Ningún paso"
+    ],
+    "search_query": "Sin salida filetype:pdf"
+  },
+  "nomination": {
+    "en": "Nomination",
+    "es": "Nominación",
+    "aliases": [
+      "Nominación"
+    ],
+    "search_query": "Nominación filetype:pdf"
+  },
+  "northanger_abbey": {
+    "en": "Northanger Abbey",
+    "es": "La abadía de Northanger",
+    "aliases": [
+      "La abadía de Northanger",
+      "Northanger Abbey"
+    ],
+    "search_query": "La abadía de Northanger filetype:pdf"
+  },
+  "nostromo": {
+    "en": "Nostromo",
+    "es": "Nostromo",
+    "aliases": [
+      "Nostromo",
+      "Nostromo: Un relato de la costa"
+    ],
+    "search_query": "Nostromo filetype:pdf"
+  },
+  "notebook": {
+    "en": "Notebook",
+    "es": "Cuaderno",
+    "aliases": [
+      "Cuaderno",
+      "Libreta"
+    ],
+    "search_query": "Cuaderno filetype:pdf"
+  },
+  "notre_dame_de_paris": {
+    "en": "Notre-Dame de Paris",
+    "es": "Nuestra Señora de París",
+    "aliases": [
+      "Nuestra Señora de París",
+      "El jorobado de Notre Dame"
+    ],
+    "search_query": "Nuestra Señora de París filetype:pdf"
+  },
+  "novelas_ejemplares": {
+    "en": "Exemplary Novels",
+    "es": "Novelas ejemplares",
+    "aliases": [
+      "Novelas ejemplares"
+    ],
+    "search_query": "Novelas ejemplares filetype:pdf"
+  },
+  "nyc_quote": {
+    "en": "NYC Quote",
+    "es": "NYC Quote",
+    "aliases": [
+      "NYC Quote"
+    ],
+    "search_query": "NYC Quote filetype:pdf"
+  },
+  "o_pioneers": {
+    "en": "O Pioneers!",
+    "es": "¡Oh, pioneros!",
+    "aliases": [
+      "¡Oh, pioneros!",
+      "Oh Pioneers!",
+      "O Pioneers!"
+    ],
+    "search_query": "Oh pioneros filetype:pdf"
+  },
+  "oliver_twist": {
+    "en": "Oliver Twist",
+    "es": "Oliver Twist",
+    "aliases": [
+      "Oliver Twist",
+      "Las aventuras de Oliver Twist"
+    ],
+    "search_query": "Oliver Twist filetype:pdf"
+  },
+  "orthodoxy": {
+    "en": "Orthodoxy",
+    "es": "Ortodoxia",
+    "aliases": [
+      "Ortodoxia",
+      "Orthodoxy"
+    ],
+    "search_query": "Ortodoxia filetype:pdf"
+  },
+  "othello": {
+    "en": "Othello",
+    "es": "Otelo",
+    "aliases": [
+      "Otelo",
+      "Othello",
+      "El moro de Venecia"
+    ],
+    "search_query": "Otelo filetype:pdf"
+  },
+  "ozma_of_oz": {
+    "en": "Ozma of Oz",
+    "es": "Ozma de Oz",
+    "aliases": [
+      "Ozma de Oz",
+      "Ozma of Oz"
+    ],
+    "search_query": "Ozma de Oz filetype:pdf"
+  },
+  "paradise_lost": {
+    "en": "Paradise Lost",
+    "es": "El paraíso perdido",
+    "aliases": [
+      "El paraíso perdido"
+    ],
+    "search_query": "El paraíso perdido filetype:pdf"
+  },
+  "patrologiae_cursus_completus": {
+    "en": "Patrologiae Cursus Completus",
+    "es": "Patrologiae Cursus Completus",
+    "aliases": [
+      "Patrologiae Cursus Completus"
+    ],
+    "search_query": "Patrologiae Cursus Completus filetype:pdf"
+  },
+  "pensees": {
+    "en": "Pensées",
+    "es": "Pensamientos",
+    "aliases": [
+      "Pensamientos"
+    ],
+    "search_query": "Pensamientos Pascal filetype:pdf"
+  },
+  "pericles": {
+    "en": "Pericles",
+    "es": "Pericles",
+    "aliases": [
+      "Pericles",
+      "Pericles, príncipe de Tiro"
+    ],
+    "search_query": "Pericles filetype:pdf"
+  },
+  "persuasion": {
+    "en": "Persuasion",
+    "es": "Persuasión",
+    "aliases": [
+      "Persuasión"
+    ],
+    "search_query": "Persuasión filetype:pdf"
+  },
+  "peter_pan": {
+    "en": "Peter Pan",
+    "es": "Peter Pan",
+    "aliases": [
+      "Peter Pan",
+      "Peter y Wendy"
+    ],
+    "search_query": "Peter Pan filetype:pdf"
+  },
+  "phantastes": {
+    "en": "Phantastes",
+    "es": "Phantastes",
+    "aliases": [
+      "Phantastes"
+    ],
+    "search_query": "Phantastes filetype:pdf"
+  },
+  "pocket_sudoku": {
+    "en": "Pocket Sudoku",
+    "es": "Sudoku de bolsillo",
+    "aliases": [
+      "Sudoku de bolsillo",
+      "Pocket Sudoku"
+    ],
+    "search_query": "Sudoku de bolsillo filetype:pdf"
+  },
+  "pocket_sudoku_easy": {
+    "en": "Pocket Sudoku Easy",
+    "es": "Sudoku de bolsillo fácil",
+    "aliases": [
+      "Sudoku de bolsillo fácil",
+      "Pocket Sudoku Easy"
+    ],
+    "search_query": "Sudoku de bolsillo fácil filetype:pdf"
+  },
+  "pocket_sudoku_hard": {
+    "en": "Pocket Sudoku Hard",
+    "es": "Sudoku de bolsillo difícil",
+    "aliases": [
+      "Sudoku de bolsillo difícil",
+      "Pocket Sudoku Hard"
+    ],
+    "search_query": "Sudoku de bolsillo difícil filetype:pdf"
+  },
+  "pocket_word_search": {
+    "en": "Pocket Word Search",
+    "es": "Sopas de letras de bolsillo",
+    "aliases": [
+      "Sopas de letras de bolsillo",
+      "Pocket Word Search"
+    ],
+    "search_query": "Sopas de letras de bolsillo filetype:pdf"
+  },
+  "poems": {
+    "en": "Poems",
+    "es": "Poemas",
+    "aliases": [
+      "Poemas",
+      "Poemas de William Wordsworth"
+    ],
+    "search_query": "Poemas William Wordsworth filetype:pdf"
+  },
+  "pollyanna": {
+    "en": "Pollyanna",
+    "es": "Pollyanna",
+    "aliases": [
+      "Pollyanna"
+    ],
+    "search_query": "Pollyanna filetype:pdf"
+  },
+  "pride_and_prejudice": {
+    "en": "Pride and Prejudice",
+    "es": "Orgullo y prejuicio",
+    "aliases": [
+      "Orgullo y prejuicio"
+    ],
+    "search_query": "Orgullo y prejuicio filetype:pdf"
+  },
+  "princesse_de_cleves": {
+    "en": "The Princess of Cleves",
+    "es": "La princesa de Clèves",
+    "aliases": [
+      "La princesa de Clèves",
+      "La princesa de Cleves"
+    ],
+    "search_query": "La princesa de Clèves filetype:pdf"
+  },
+  "project_box": {
+    "en": "Project Box",
+    "es": "Project Box",
+    "aliases": [
+      "Project Box"
+    ],
+    "search_query": "Project Box filetype:pdf"
+  },
+  "q_horatii_flacci_opera": {
+    "en": "The Works of Horace",
+    "es": "Obras de Horacio",
+    "aliases": [
+      "Obras de Horacio",
+      "Q. Horatii Flacci opera"
+    ],
+    "search_query": "Obras de Horacio filetype:pdf"
+  },
+  "qed_state_school_guide_2006_2007": {
+    "en": "QED State School Guide 2006-2007",
+    "es": "QED State School Guide 2006-2007",
+    "aliases": [
+      "QED State School Guide 2006-2007"
+    ],
+    "search_query": "QED State School Guide 2006-2007 filetype:pdf"
+  },
+  "qod_4": {
+    "en": "QoD 4",
+    "es": "QoD 4",
+    "aliases": [
+      "QoD 4"
+    ],
+    "search_query": "QoD 4 filetype:pdf"
+  },
+  "qu_est_ce_que_la_propriete": {
+    "en": "What Is Property?",
+    "es": "¿Qué es la propiedad?",
+    "aliases": [
+      "¿Qué es la propiedad?",
+      "Qu'est-ce que la propriété?"
+    ],
+    "search_query": "¿Qué es la propiedad? filetype:pdf"
+  },
+  "quality_street_a_comedy": {
+    "en": "Quality Street",
+    "es": "Quality Street",
+    "aliases": [
+      "Quality Street"
+    ],
+    "search_query": "Quality Street filetype:pdf"
+  },
+  "quatrevingt_treize": {
+    "en": "Ninety-Three",
+    "es": "Noventa y tres",
+    "aliases": [
+      "Noventa y tres"
+    ],
+    "search_query": "Noventa y tres filetype:pdf"
+  },
+  "quavermusic": {
+    "en": "QuaverMusic",
+    "es": "QuaverMusic",
+    "aliases": [
+      "QuaverMusic"
+    ],
+    "search_query": "QuaverMusic filetype:pdf"
+  },
+  "queechy": {
+    "en": "Queechy",
+    "es": "Queechy",
+    "aliases": [
+      "Queechy"
+    ],
+    "search_query": "Queechy filetype:pdf"
+  },
+  "queen_lucia": {
+    "en": "Queen Lucia",
+    "es": "Queen Lucia",
+    "aliases": [
+      "Queen Lucia",
+      "Reina Lucia"
+    ],
+    "search_query": "Queen Lucia filetype:pdf"
+  },
+  "queen_of_the_black_coast": {
+    "en": "Queen of the Black Coast",
+    "es": "La reina de la Costa Negra",
+    "aliases": [
+      "La reina de la Costa Negra"
+    ],
+    "search_query": "La reina de la Costa Negra filetype:pdf"
+  },
+  "queen_of_the_dawn": {
+    "en": "Queen of the Dawn",
+    "es": "La reina del alba",
+    "aliases": [
+      "La reina del alba",
+      "La reina del amanecer"
+    ],
+    "search_query": "La reina del alba filetype:pdf"
+  },
+  "queen_sheba_s_ring": {
+    "en": "Queen Sheba's Ring",
+    "es": "El anillo de la reina de Saba",
+    "aliases": [
+      "El anillo de la reina de Saba"
+    ],
+    "search_query": "El anillo de la reina de Saba filetype:pdf"
+  },
+  "queen_victoria": {
+    "en": "Queen Victoria",
+    "es": "Reina Victoria",
+    "aliases": [
+      "Reina Victoria",
+      "Queen Victoria"
+    ],
+    "search_query": "Reina Victoria filetype:pdf"
+  },
+  "queer_little_folks": {
+    "en": "Queer Little Folks",
+    "es": "Queer Little Folks",
+    "aliases": [
+      "Queer Little Folks"
+    ],
+    "search_query": "Queer Little Folks filetype:pdf"
+  },
+  "queer_places": {
+    "en": "Queer Places",
+    "es": "Queer Places",
+    "aliases": [
+      "Queer Places"
+    ],
+    "search_query": "Queer Places filetype:pdf"
+  },
+  "quentin_durward_or_the_fortunate_scotsman": {
+    "en": "Quentin Durward",
+    "es": "Quentin Durward",
+    "aliases": [
+      "Quentin Durward"
+    ],
+    "search_query": "Quentin Durward filetype:pdf"
+  },
+  "quick_notes": {
+    "en": "Quick Notes",
+    "es": "Quick Notes",
+    "aliases": [
+      "Quick Notes"
+    ],
+    "search_query": "Quick Notes filetype:pdf"
+  },
+  "quo_vadis_powiesc_z_czasow_nerona": {
+    "en": "Quo Vadis",
+    "es": "Quo Vadis?",
+    "aliases": [
+      "Quo Vadis?",
+      "Quo Vadis"
+    ],
+    "search_query": "Quo Vadis? filetype:pdf"
+  },
+  "quran": {
+    "en": "Quran",
+    "es": "Corán",
+    "aliases": [
+      "Corán",
+      "El Corán"
+    ],
+    "search_query": "Corán filetype:pdf"
+  },
+  "rainbow_valley": {
+    "en": "Rainbow Valley",
+    "es": "El valle del arco iris",
+    "aliases": [
+      "El valle del arco iris",
+      "Valle Arco Iris"
+    ],
+    "search_query": "El valle del arco iris filetype:pdf"
+  },
+  "raspberry_jam": {
+    "en": "Raspberry Jam",
+    "es": "Mermelada de frambuesa",
+    "aliases": [
+      "Mermelada de frambuesa",
+      "Raspberry Jam"
+    ],
+    "search_query": "Mermelada de frambuesa filetype:pdf"
+  },
+  "report_on_the_census_of_production": {
+    "en": "Report on the Census of Production",
+    "es": "Informe sobre el censo de producción",
+    "aliases": [
+      "Informe sobre el censo de producción"
+    ],
+    "search_query": "Informe sobre el censo de producción filetype:pdf"
+  },
+  "riceyman_steps": {
+    "en": "Riceyman Steps",
+    "es": "Los escalones de Riceyman",
+    "aliases": [
+      "Los escalones de Riceyman",
+      "Riceyman Steps"
+    ],
+    "search_query": "Los escalones de Riceyman filetype:pdf"
+  },
+  "richard_ii": {
+    "en": "Richard II",
+    "es": "Ricardo II",
+    "aliases": [
+      "Ricardo II"
+    ],
+    "search_query": "Ricardo II filetype:pdf"
+  },
+  "richard_iii": {
+    "en": "Richard III",
+    "es": "Ricardo III",
+    "aliases": [
+      "Ricardo III"
+    ],
+    "search_query": "Ricardo III filetype:pdf"
+  },
+  "riders_of_the_purple_sage": {
+    "en": "Riders of the Purple Sage",
+    "es": "Jinetes de la pradera púrpura",
+    "aliases": [
+      "Jinetes de la pradera púrpura",
+      "Los jinetes de la pradera purpúrea"
+    ],
+    "search_query": "Jinetes de la pradera púrpura filetype:pdf"
+  },
+  "riders_of_the_silence": {
+    "en": "Riders Of The Silence",
+    "es": "Los jinetes del silencio",
+    "aliases": [
+      "Los jinetes del silencio",
+      "Riders Of The Silence"
+    ],
+    "search_query": "Los jinetes del silencio filetype:pdf"
+  },
+  "rights_of_man": {
+    "en": "Rights of Man",
+    "es": "Los derechos del hombre",
+    "aliases": [
+      "Los derechos del hombre",
+      "Rights of Man"
+    ],
+    "search_query": "Los derechos del hombre filetype:pdf"
+  },
+  "rilla_of_ingleside": {
+    "en": "Rilla of Ingleside",
+    "es": "Rilla de Ingleside",
+    "aliases": [
+      "Rilla de Ingleside",
+      "Rilla, la de Ingleside"
+    ],
+    "search_query": "Rilla de Ingleside filetype:pdf"
+  },
+  "rime": {
+    "en": "Canzoniere",
+    "es": "Cancionero",
+    "aliases": [
+      "Cancionero",
+      "Rimas",
+      "Cancionero de Petrarca"
+    ],
+    "search_query": "Cancionero Petrarca filetype:pdf"
+  },
+  "rinkitink_in_oz": {
+    "en": "Rinkitink in Oz",
+    "es": "Rinkitink en Oz",
+    "aliases": [
+      "Rinkitink en Oz"
+    ],
+    "search_query": "Rinkitink en Oz filetype:pdf"
+  },
+  "rob_roy": {
+    "en": "Rob Roy",
+    "es": "Rob Roy",
+    "aliases": [
+      "Rob Roy"
+    ],
+    "search_query": "Rob Roy filetype:pdf"
+  },
+  "robin_hood": {
+    "en": "Robin Hood",
+    "es": "Robin Hood",
+    "aliases": [
+      "Robin Hood",
+      "Las alegres aventuras de Robin Hood"
+    ],
+    "search_query": "Robin Hood filetype:pdf"
+  },
+  "robinson_crusoe": {
+    "en": "Robinson Crusoe",
+    "es": "Robinson Crusoe",
+    "aliases": [
+      "Robinson Crusoe",
+      "Las aventuras de Robinson Crusoe"
+    ],
+    "search_query": "Robinson Crusoe filetype:pdf"
+  },
+  "rodney_stone": {
+    "en": "Rodney Stone",
+    "es": "Rodney Stone",
+    "aliases": [
+      "Rodney Stone"
+    ],
+    "search_query": "Rodney Stone filetype:pdf"
+  },
+  "romeo_and_juliet": {
+    "en": "Romeo and Juliet",
+    "es": "Romeo y Julieta",
+    "aliases": [
+      "Romeo y Julieta"
+    ],
+    "search_query": "Romeo y Julieta filetype:pdf"
+  },
+  "romeo_juliet": {
+    "en": "Romeo & Juliet",
+    "es": "Romeo y Julieta",
+    "aliases": [
+      "Romeo y Julieta",
+      "Romeo & Juliet"
+    ],
+    "search_query": "Romeo y Julieta filetype:pdf"
+  },
+  "rose_in_bloom": {
+    "en": "Rose in Bloom",
+    "es": "Rosa en flor",
+    "aliases": [
+      "Rosa en flor",
+      "Rose in Bloom"
+    ],
+    "search_query": "Rosa en flor filetype:pdf"
+  },
+  "roughing_it": {
+    "en": "Roughing It",
+    "es": "Pasando penalidades",
+    "aliases": [
+      "Pasando penalidades",
+      "Otra vez peregrino",
+      "Roughing It"
+    ],
+    "search_query": "Pasando penalidades filetype:pdf"
+  },
+  "running_log_book": {
+    "en": "Running Log Book",
+    "es": "Libro de registro de carreras",
+    "aliases": [
+      "Libro de registro de carreras",
+      "Running Log Book"
+    ],
+    "search_query": "Libro de registro de carreras filetype:pdf"
+  },
+  "saint_francis_of_assisi": {
+    "en": "Saint Francis of Assisi",
+    "es": "San Francisco de Asís",
+    "aliases": [
+      "San Francisco de Asís"
+    ],
+    "search_query": "San Francisco de Asís filetype:pdf"
+  },
+  "sense_and_sensibility": {
+    "en": "Sense and Sensibility",
+    "es": "Sentido y sensibilidad",
+    "aliases": [
+      "Sentido y sensibilidad",
+      "Sensatez y sentimientos"
+    ],
+    "search_query": "Sentido y sensibilidad filetype:pdf"
+  },
+  "she": {
+    "en": "She",
+    "es": "Ella",
+    "aliases": [
+      "Ella",
+      "Ella: La historia de una aventura misteriosa"
+    ],
+    "search_query": "Ella filetype:pdf"
+  },
+  "shirley": {
+    "en": "Shirley",
+    "es": "Shirley",
+    "aliases": [
+      "Shirley"
+    ],
+    "search_query": "Shirley filetype:pdf"
+  },
+  "silas_marner": {
+    "en": "Silas Marner",
+    "es": "Silas Marner",
+    "aliases": [
+      "Silas Marner",
+      "Silas Marner: el tejedor de Raveloe"
+    ],
+    "search_query": "Silas Marner filetype:pdf"
+  },
+  "sister_carrie": {
+    "en": "Sister Carrie",
+    "es": "Jennie Gerhardt / Sister Carrie",
+    "aliases": [
+      "Jennie Gerhardt / Sister Carrie",
+      "Sister Carrie",
+      "Hermana Carrie"
+    ],
+    "search_query": "Hermana Carrie filetype:pdf"
+  },
+  "sky_island": {
+    "en": "Sky Island",
+    "es": "La isla del cielo",
+    "aliases": [
+      "La isla del cielo",
+      "Sky Island"
+    ],
+    "search_query": "La isla del cielo filetype:pdf"
+  },
+  "sonnets": {
+    "en": "Sonnets",
+    "es": "Sonetos",
+    "aliases": [
+      "Sonetos",
+      "Los sonetos de Shakespeare"
+    ],
+    "search_query": "Sonetos filetype:pdf"
+  },
+  "study_guide_the_other_wes_moore_by_wes_moore": {
+    "en": "Study Guide -- The Other Wes Moore by Wes Moore",
+    "es": "Guía de estudio The Other Wes Moore",
+    "aliases": [
+      "Guía de estudio The Other Wes Moore"
+    ],
+    "search_query": "Guía de estudio The Other Wes Moore filetype:pdf"
+  },
+  "sudoku_puzzle_book": {
+    "en": "Sudoku Puzzle Book",
+    "es": "Libro de rompecabezas de Sudoku",
+    "aliases": [
+      "Libro de rompecabezas de Sudoku",
+      "Sudoku Libro de Pasatiempos"
+    ],
+    "search_query": "Libro de rompecabezas de Sudoku filetype:pdf"
+  },
+  "tao_te_ching": {
+    "en": "Tao te Ching",
+    "es": "Tao Te Ching",
+    "aliases": [
+      "Tao Te Ching",
+      "Dao De Jing"
+    ],
+    "search_query": "Tao Te Ching filetype:pdf"
+  },
+  "tess_of_the_d_urbervilles": {
+    "en": "Tess of the d'Urbervilles",
+    "es": "Tess de los d'Urberville",
+    "aliases": [
+      "Tess de los d'Urberville",
+      "Tess, la de los d'Urberville"
+    ],
+    "search_query": "Tess de los d'Urberville filetype:pdf"
+  },
+  "the_adventures_of_sherlock_holmes_12_stories": {
+    "en": "The Adventures of Sherlock Holmes",
+    "es": "Las aventuras de Sherlock Holmes",
+    "aliases": [
+      "Las aventuras de Sherlock Holmes"
+    ],
+    "search_query": "Las aventuras de Sherlock Holmes filetype:pdf"
+  },
+  "the_adventures_of_tom_sawyer": {
+    "en": "The Adventures of Tom Sawyer",
+    "es": "Las aventuras de Tom Sawyer",
+    "aliases": [
+      "Las aventuras de Tom Sawyer"
+    ],
+    "search_query": "Las aventuras de Tom Sawyer filetype:pdf"
+  },
+  "the_art_of_war": {
+    "en": "The Art of War",
+    "es": "El arte de la guerra",
+    "aliases": [
+      "El arte de la guerra"
+    ],
+    "search_query": "El arte de la guerra filetype:pdf"
+  },
+  "the_autobiography_of_benjamin_franklin": {
+    "en": "The Autobiography of Benjamin Franklin",
+    "es": "Autobiografía de Benjamin Franklin",
+    "aliases": [
+      "Autobiografía de Benjamin Franklin"
+    ],
+    "search_query": "Autobiografía de Benjamin Franklin filetype:pdf"
+  },
+  "the_battle_of_life": {
+    "en": "The Battle of Life",
+    "es": "La batalla de la vida",
+    "aliases": [
+      "La batalla de la vida"
+    ],
+    "search_query": "La batalla de la vida filetype:pdf"
+  },
+  "the_blue_fairy_book": {
+    "en": "The Blue Fairy Book",
+    "es": "El libro azul de las hadas",
+    "aliases": [
+      "El libro azul de las hadas"
+    ],
+    "search_query": "El libro azul de las hadas filetype:pdf"
+  },
+  "the_book_of_dragons": {
+    "en": "The Book of Dragons",
+    "es": "El libro de los dragones",
+    "aliases": [
+      "El libro de los dragones"
+    ],
+    "search_query": "El libro de los dragones filetype:pdf"
+  },
+  "the_call_of_the_wild": {
+    "en": "The Call of the Wild",
+    "es": "La llamada de lo salvaje",
+    "aliases": [
+      "La llamada de lo salvaje",
+      "El llamado de la selva",
+      "La llamada de la selva"
+    ],
+    "search_query": "La llamada de lo salvaje filetype:pdf"
+  },
+  "the_canterbury_tales": {
+    "en": "The Canterbury Tales",
+    "es": "Los cuentos de Canterbury",
+    "aliases": [
+      "Los cuentos de Canterbury"
+    ],
+    "search_query": "Los cuentos de Canterbury filetype:pdf"
+  },
+  "the_catcher_in_the_rye": {
+    "en": "The Catcher in the Rye",
+    "es": "El guardián entre el centeno",
+    "aliases": [
+      "El guardián entre el centeno",
+      "El cazador oculto"
+    ],
+    "search_query": "El guardián entre el centeno filetype:pdf"
+  },
+  "the_comedy_of_errors": {
+    "en": "The Comedy of Errors",
+    "es": "La comedia de las equivocaciones",
+    "aliases": [
+      "La comedia de las equivocaciones",
+      "Los malentendidos",
+      "La comedia de los errores"
+    ],
+    "search_query": "La comedia de las equivocaciones filetype:pdf"
+  },
+  "the_count_of_monte_cristo": {
+    "en": "The Count of Monte Cristo",
+    "es": "El conde de Montecristo",
+    "aliases": [
+      "El conde de Montecristo"
+    ],
+    "search_query": "El conde de Montecristo filetype:pdf"
+  },
+  "the_cricket_on_the_hearth": {
+    "en": "The Cricket on the Hearth",
+    "es": "El grillo del hogar",
+    "aliases": [
+      "El grillo del hogar"
+    ],
+    "search_query": "El grillo del hogar filetype:pdf"
+  },
+  "the_devotional_bible_for_dads": {
+    "en": "The Devotional Bible for Dads",
+    "es": "La Biblia devocional para papás",
+    "aliases": [
+      "La Biblia devocional para papás",
+      "Biblia devocional para padres"
+    ],
+    "search_query": "La Biblia devocional para papás filetype:pdf"
+  },
+  "the_great_gatsby": {
+    "en": "The Great Gatsby",
+    "es": "El gran Gatsby",
+    "aliases": [
+      "El gran Gatsby"
+    ],
+    "search_query": "El gran Gatsby filetype:pdf"
+  },
+  "the_history_of_the_decline_and_fall_of_the_roman_empire": {
+    "en": "The History of the Decline and Fall of the Roman Empire",
+    "es": "Historia de la decadencia y caída del Imperio romano",
+    "aliases": [
+      "Historia de la decadencia y caída del Imperio romano",
+      "Historia de la decadencia y caída del Imperio Romano",
+      "Decadencia y caída del Imperio romano"
+    ],
+    "search_query": "Historia de la decadencia y caída del Imperio romano filetype:pdf"
+  },
+  "the_hound_of_the_baskervilles": {
+    "en": "The Hound of the Baskervilles",
+    "es": "El sabueso de los Baskerville",
+    "aliases": [
+      "El sabueso de los Baskerville",
+      "El perro de los Baskerville"
+    ],
+    "search_query": "El sabueso de los Baskerville filetype:pdf"
+  },
+  "the_house_of_mirth": {
+    "en": "The House of Mirth",
+    "es": "La casa de la alegría",
+    "aliases": [
+      "La casa de la alegría"
+    ],
+    "search_query": "La casa de la alegría filetype:pdf"
+  },
+  "the_innocence_of_father_brown_father_brown_mystery": {
+    "en": "The Innocence of Father Brown",
+    "es": "La inocencia del padre Brown",
+    "aliases": [
+      "La inocencia del padre Brown"
+    ],
+    "search_query": "La inocencia del padre Brown filetype:pdf"
+  },
+  "the_jewel_of_seven_stars": {
+    "en": "The Jewel of Seven Stars",
+    "es": "La joya de las siete estrellas",
+    "aliases": [
+      "La joya de las siete estrellas"
+    ],
+    "search_query": "La joya de las siete estrellas filetype:pdf"
+  },
+  "the_jungle": {
+    "en": "The Jungle",
+    "es": "La jungla",
+    "aliases": [
+      "La jungla",
+      "La obra"
+    ],
+    "search_query": "La jungla filetype:pdf"
+  },
+  "the_last_of_the_mohicans": {
+    "en": "The Last of the Mohicans",
+    "es": "El último mohicano",
+    "aliases": [
+      "El último mohicano",
+      "El último de los mohicanos"
+    ],
+    "search_query": "El último mohicano filetype:pdf"
+  },
+  "the_legend_of_sleepy_hollow": {
+    "en": "The Legend of Sleepy Hollow",
+    "es": "La leyenda de Sleepy Hollow",
+    "aliases": [
+      "La leyenda de Sleepy Hollow",
+      "La leyenda de Sleepy Hollow y otros cuentos"
+    ],
+    "search_query": "La leyenda de Sleepy Hollow filetype:pdf"
+  },
+  "the_little_prince": {
+    "en": "The Little Prince",
+    "es": "El principito",
+    "aliases": [
+      "El principito"
+    ],
+    "search_query": "El principito filetype:pdf"
+  },
+  "the_lord_of_the_rings": {
+    "en": "The Lord of the Rings",
+    "es": "El Señor de los Anillos",
+    "aliases": [
+      "El Señor de los Anillos"
+    ],
+    "search_query": "El Señor de los Anillos filetype:pdf"
+  },
+  "the_lost_world": {
+    "en": "The Lost World",
+    "es": "El mundo perdido",
+    "aliases": [
+      "El mundo perdido"
+    ],
+    "search_query": "El mundo perdido filetype:pdf"
+  },
+  "the_man_who_knew_too_much": {
+    "en": "The Man Who Knew Too Much",
+    "es": "El hombre que sabía demasiado",
+    "aliases": [
+      "El hombre que sabía demasiado"
+    ],
+    "search_query": "El hombre que sabía demasiado filetype:pdf"
+  },
+  "the_man_who_was_thursday": {
+    "en": "The Man Who Was Thursday",
+    "es": "El hombre que fue Jueves",
+    "aliases": [
+      "El hombre que fue Jueves",
+      "El hombre que fue jueves"
+    ],
+    "search_query": "El hombre que fue Jueves filetype:pdf"
+  },
+  "the_marvelous_land_of_oz": {
+    "en": "The Marvelous Land of Oz",
+    "es": "Maravillosa tierra de Oz",
+    "aliases": [
+      "Maravillosa tierra de Oz",
+      "El marvilloso país de Oz"
+    ],
+    "search_query": "Maravillosa tierra de Oz filetype:pdf"
+  },
+  "the_mayor_of_casterbridge": {
+    "en": "The Mayor of Casterbridge",
+    "es": "El alcalde de Casterbridge",
+    "aliases": [
+      "El alcalde de Casterbridge",
+      "El alcalde de Casterbridge: Vida y muerte de un hombre de carácter"
+    ],
+    "search_query": "El alcalde de Casterbridge filetype:pdf"
+  },
+  "the_merchant_of_venice": {
+    "en": "The Merchant of Venice",
+    "es": "El mercader de Venecia",
+    "aliases": [
+      "El mercader de Venecia"
+    ],
+    "search_query": "El mercader de Venecia filetype:pdf"
+  },
+  "the_mill_on_the_floss": {
+    "en": "The Mill on the Floss",
+    "es": "El molino de Floss",
+    "aliases": [
+      "El molino de Floss",
+      "El molino en el Floss"
+    ],
+    "search_query": "El molino de Floss filetype:pdf"
+  },
+  "the_moonstone": {
+    "en": "The Moonstone",
+    "es": "La piedra lunar",
+    "aliases": [
+      "La piedra lunar"
+    ],
+    "search_query": "La piedra lunar filetype:pdf"
+  },
+  "the_mysterious_affair_at_styles": {
+    "en": "The Mysterious Affair at Styles",
+    "es": "El misterioso caso de Styles",
+    "aliases": [
+      "El misterioso caso de Styles",
+      "El misterioso asunto de Styles"
+    ],
+    "search_query": "El misterioso caso de Styles filetype:pdf"
+  },
+  "the_odyssey": {
+    "en": "The Odyssey",
+    "es": "La Odisea",
+    "aliases": [
+      "La Odisea",
+      "Odisea"
+    ],
+    "search_query": "La Odisea filetype:pdf"
+  },
+  "the_old_curiosity_shop": {
+    "en": "The Old Curiosity Shop",
+    "es": "Almacén de antigüedades",
+    "aliases": [
+      "Almacén de antigüedades",
+      "La tienda de antigüedades"
+    ],
+    "search_query": "Almacén de antigüedades filetype:pdf"
+  },
+  "the_picture_of_dorian_gray": {
+    "en": "The Picture of Dorian Gray",
+    "es": "El retrato de Dorian Gray",
+    "aliases": [
+      "El retrato de Dorian Gray"
+    ],
+    "search_query": "El retrato de Dorian Gray filetype:pdf"
+  },
+  "the_pilgrim_s_progress": {
+    "en": "The Pilgrim's Progress",
+    "es": "El progreso del peregrino",
+    "aliases": [
+      "El progreso del peregrino",
+      "El viaje del peregrino"
+    ],
+    "search_query": "El progreso del peregrino filetype:pdf"
+  },
+  "the_prince": {
+    "en": "The Prince",
+    "es": "El príncipe",
+    "aliases": [
+      "El príncipe"
+    ],
+    "search_query": "El príncipe filetype:pdf"
+  },
+  "the_prince_and_the_pauper": {
+    "en": "The Prince and the Pauper",
+    "es": "El príncipe y el mendigo",
+    "aliases": [
+      "El príncipe y el mendigo",
+      "El príncipe y el pordiosero"
+    ],
+    "search_query": "El príncipe y el mendigo filetype:pdf"
+  },
+  "the_princess_and_the_goblin": {
+    "en": "The Princess and the Goblin",
+    "es": "La princesa y los trasgos",
+    "aliases": [
+      "La princesa y los trasgos",
+      "La princesa y el gnomo"
+    ],
+    "search_query": "La princesa y los trasgos filetype:pdf"
+  },
+  "the_railway_children": {
+    "en": "The Railway Children",
+    "es": "Los chicos del ferrocarril",
+    "aliases": [
+      "Los chicos del ferrocarril",
+      "Los niños del tren"
+    ],
+    "search_query": "Los chicos del ferrocarril filetype:pdf"
+  },
+  "the_scarlet_letter": {
+    "en": "The Scarlet Letter",
+    "es": "La letra escarlata",
+    "aliases": [
+      "La letra escarlata",
+      "La letra roja"
+    ],
+    "search_query": "La letra escarlata filetype:pdf"
+  },
+  "the_secret_adversary": {
+    "en": "The Secret Adversary",
+    "es": "El misterioso adversario",
+    "aliases": [
+      "El misterioso adversario",
+      "El adversario secreto"
+    ],
+    "search_query": "El misterioso adversario filetype:pdf"
+  },
+  "the_secret_garden": {
+    "en": "The Secret Garden",
+    "es": "El jardín secreto",
+    "aliases": [
+      "El jardín secreto"
+    ],
+    "search_query": "El jardín secreto filetype:pdf"
+  },
+  "the_sign_of_four": {
+    "en": "The Sign of the Four",
+    "es": "El signo de los cuatro",
+    "aliases": [
+      "El signo de los cuatro",
+      "El signo de los 4"
+    ],
+    "search_query": "El signo de los cuatro filetype:pdf"
+  },
+  "the_story_of_the_treasure_seekers": {
+    "en": "The Story of the Treasure Seekers",
+    "es": "Los buscadores de tesoros",
+    "aliases": [
+      "Los buscadores de tesoros",
+      "La historia de los buscadores de tesoros"
+    ],
+    "search_query": "Los buscadores de tesoros filetype:pdf"
+  },
+  "the_taming_of_the_shrew": {
+    "en": "The Taming of the Shrew",
+    "es": "La fierecilla domada",
+    "aliases": [
+      "La fierecilla domada",
+      "La doma de la bravía"
+    ],
+    "search_query": "La fierecilla domada filetype:pdf"
+  },
+  "the_tempest": {
+    "en": "The Tempest",
+    "es": "La tempestad",
+    "aliases": [
+      "La tempestad"
+    ],
+    "search_query": "La tempestad filetype:pdf"
+  },
+  "the_thirty_nine_steps": {
+    "en": "The Thirty-Nine Steps",
+    "es": "Los treinta y nueve escalones",
+    "aliases": [
+      "Los treinta y nueve escalones",
+      "Los 39 escalones"
+    ],
+    "search_query": "Los treinta y nueve escalones filetype:pdf"
+  },
+  "the_time_machine": {
+    "en": "The Time Machine",
+    "es": "La máquina del tiempo",
+    "aliases": [
+      "La máquina del tiempo"
+    ],
+    "search_query": "La máquina del tiempo filetype:pdf"
+  },
+  "the_valley_of_fear": {
+    "en": "The Valley of Fear",
+    "es": "El valle del terror",
+    "aliases": [
+      "El valle del terror"
+    ],
+    "search_query": "El valle del terror filetype:pdf"
+  },
+  "the_wind_in_the_willows": {
+    "en": "The Wind in the Willows",
+    "es": "El viento en los sauces",
+    "aliases": [
+      "El viento en los sauces"
+    ],
+    "search_query": "El viento en los sauces filetype:pdf"
+  },
+  "the_woman_in_white": {
+    "en": "The Woman in White",
+    "es": "La dama de blanco",
+    "aliases": [
+      "La dama de blanco",
+      "La mujer de blanco"
+    ],
+    "search_query": "La dama de blanco filetype:pdf"
+  },
+  "the_wonderful_wizard_of_oz": {
+    "en": "The Wonderful Wizard of Oz",
+    "es": "El maravilloso mago de Oz",
+    "aliases": [
+      "El maravilloso mago de Oz",
+      "El mago de Oz"
+    ],
+    "search_query": "El maravilloso mago de Oz filetype:pdf"
+  },
+  "the_yellow_wallpaper": {
+    "en": "The Yellow Wallpaper",
+    "es": "El papel pintado amarillo",
+    "aliases": [
+      "El papel pintado amarillo",
+      "El tapiz amarillo"
+    ],
+    "search_query": "El papel pintado amarillo filetype:pdf"
+  },
+  "three_men_in_a_boat_to_say_nothing_of_the_dog": {
+    "en": "Three Men in a Boat (To Say Nothing of the Dog)",
+    "es": "Tres hombres en un barco",
+    "aliases": [
+      "Tres hombres en un barco",
+      "Tres hombres en una barca (por no hablar del perro)"
+    ],
+    "search_query": "Tres hombres en un barco filetype:pdf"
+  },
+  "through_the_looking_glass": {
+    "en": "Through the Looking-Glass",
+    "es": "A través del espejo y lo que Alicia encontró allí",
+    "aliases": [
+      "A través del espejo y lo que Alicia encontró allí",
+      "A través del espejo",
+      "Alicia a través del espejo"
+    ],
+    "search_query": "A través del espejo y lo que Alicia encontró allí filetype:pdf"
+  },
+  "to_kill_a_mockingbird": {
+    "en": "To Kill a Mockingbird",
+    "es": "Matar a un ruiseñor",
+    "aliases": [
+      "Matar a un ruiseñor",
+      "Matar un ruiseñor"
+    ],
+    "search_query": "Matar a un ruiseñor filetype:pdf"
+  },
+  "treasure_island": {
+    "en": "Treasure Island",
+    "es": "La isla del tesoro",
+    "aliases": [
+      "La isla del tesoro"
+    ],
+    "search_query": "La isla del tesoro filetype:pdf"
+  },
+  "troilus_and_cressida": {
+    "en": "Troilus and Cressida",
+    "es": "Troilo y Crésida",
+    "aliases": [
+      "Troilo y Crésida",
+      "Troilo y Cressida"
+    ],
+    "search_query": "Troilo y Crésida filetype:pdf"
+  },
+  "twelfth_night_or_what_you_will": {
+    "en": "Twelfth Night, or What You Will",
+    "es": "Noche de reyes",
+    "aliases": [
+      "Noche de reyes",
+      "Noche de Reyes",
+      "Lo que queráis"
+    ],
+    "search_query": "Noche de reyes filetype:pdf"
+  },
+  "twelve_years_a_slave": {
+    "en": "Twelve Years a Slave",
+    "es": "12 años de esclavitud",
+    "aliases": [
+      "12 años de esclavitud",
+      "Doce años de esclavitud"
+    ],
+    "search_query": "12 años de esclavitud filetype:pdf"
+  },
+  "two_gentlemen_of_verona": {
+    "en": "The Two Gentlemen of Verona",
+    "es": "Los dos hidalgos de Verona",
+    "aliases": [
+      "Los dos hidalgos de Verona",
+      "Los dos caballeros de Verona"
+    ],
+    "search_query": "Los dos hidalgos de Verona filetype:pdf"
+  },
+  "u_s_censuses_of_population_and_housing_1960": {
+    "en": "U.S. Censuses of Population and Housing, 1960",
+    "es": "Censos de población y vivienda de EE. UU. de 1960",
+    "aliases": [
+      "Censos de población y vivienda de EE. UU. de 1960"
+    ],
+    "search_query": "Censos de población y vivienda de EE. UU. de 1960 filetype:pdf"
+  },
+  "u_s_postal_service": {
+    "en": "U.S. Postal Service",
+    "es": "Servicio Postal de los Estados Unidos",
+    "aliases": [
+      "Servicio Postal de los Estados Unidos"
+    ],
+    "search_query": "Servicio Postal de los Estados Unidos filetype:pdf"
+  },
+  "uber_die_spezielle_und_die_allgemeine_relativitatstheorie": {
+    "en": "Relativity: The Special and the General Theory",
+    "es": "Sobre la teoría de la relatividad especial y general",
+    "aliases": [
+      "Sobre la teoría de la relatividad especial y general",
+      "La relatividad: Teoría especial y general"
+    ],
+    "search_query": "Sobre la teoría de la relatividad especial y general filetype:pdf"
+  },
+  "ultimate_christmas_coloring_book_for_kids": {
+    "en": "Ultimate Christmas Coloring Book for Kids",
+    "es": "El gran libro de colorear de Navidad para niños",
+    "aliases": [
+      "El gran libro de colorear de Navidad para niños"
+    ],
+    "search_query": "El gran libro de colorear de Navidad para niños filetype:pdf"
+  },
+  "ulysses": {
+    "en": "Ulysses",
+    "es": "Ulises",
+    "aliases": [
+      "Ulises"
+    ],
+    "search_query": "Ulises filetype:pdf"
+  },
+  "uncle_bernac": {
+    "en": "Uncle Bernac",
+    "es": "El tío Bernac",
+    "aliases": [
+      "El tío Bernac",
+      "El tio Bernac"
+    ],
+    "search_query": "El tío Bernac filetype:pdf"
+  },
+  "uncle_silas": {
+    "en": "Uncle Silas",
+    "es": "El tío Silas",
+    "aliases": [
+      "El tío Silas",
+      "El tio Silas"
+    ],
+    "search_query": "El tío Silas filetype:pdf"
+  },
+  "uncle_tom_s_cabin": {
+    "en": "Uncle Tom's Cabin",
+    "es": "La cabaña del tío Tom",
+    "aliases": [
+      "La cabaña del tío Tom",
+      "La cabana del tio Tom"
+    ],
+    "search_query": "La cabaña del tío Tom filetype:pdf"
+  },
+  "under_the_greenwood_tree_or_the_mellstock_quire": {
+    "en": "Under the Greenwood Tree",
+    "es": "Bajo el bosque",
+    "aliases": [
+      "Bajo el bosque",
+      "Bajo el árbol de Greenwood"
+    ],
+    "search_query": "Bajo el bosque filetype:pdf"
+  },
+  "under_the_lilacs": {
+    "en": "Under the Lilacs",
+    "es": "Bajo las lilas",
+    "aliases": [
+      "Bajo las lilas"
+    ],
+    "search_query": "Bajo las lilas filetype:pdf"
+  },
+  "undine_eine_erzahlung": {
+    "en": "Undine",
+    "es": "Ondina",
+    "aliases": [
+      "Ondina",
+      "Undine"
+    ],
+    "search_query": "Ondina filetype:pdf"
+  },
+  "unforgettable_man": {
+    "en": "Unforgettable Man",
+    "es": "Un hombre inolvidable",
+    "aliases": [
+      "Un hombre inolvidable"
+    ],
+    "search_query": "Un hombre inolvidable filetype:pdf"
+  },
+  "ungava_a_tale_of_the_esquimaux_land": {
+    "en": "Ungava, a Tale of Esquimaux-Land",
+    "es": "Ungava",
+    "aliases": [
+      "Ungava"
+    ],
+    "search_query": "Ungava filetype:pdf"
+  },
+  "unicorn_coloring_book_for_adults": {
+    "en": "Unicorn Coloring Book for Adults",
+    "es": "Libro para colorear de unicornios para adultos",
+    "aliases": [
+      "Libro para colorear de unicornios para adultos"
+    ],
+    "search_query": "Libro para colorear de unicornios para adultos filetype:pdf"
+  },
+  "unto_this_last": {
+    "en": "Unto This Last",
+    "es": "A este último",
+    "aliases": [
+      "A este último",
+      "Unto This Last"
+    ],
+    "search_query": "A este último filetype:pdf"
+  },
+  "up_from_slavery": {
+    "en": "Up from Slavery",
+    "es": "Subiendo desde la esclavitud",
+    "aliases": [
+      "Subiendo desde la esclavitud",
+      "La esclavitud y yo"
+    ],
+    "search_query": "Subiendo desde la esclavitud filetype:pdf"
+  },
+  "utilitarianism": {
+    "en": "Utilitarianism",
+    "es": "El utilitarismo",
+    "aliases": [
+      "El utilitarismo",
+      "Utilitarismo"
+    ],
+    "search_query": "El utilitarismo filetype:pdf"
+  },
+  "utopia": {
+    "en": "Utopia",
+    "es": "Utopía",
+    "aliases": [
+      "Utopía",
+      "De optimo reipublicae statu deque nova insula Utopia"
+    ],
+    "search_query": "Utopía filetype:pdf"
+  },
+  "valley_of_wild_horses": {
+    "en": "Valley of Wild Horses",
+    "es": "El valle de los caballos salvajes",
+    "aliases": [
+      "El valle de los caballos salvajes"
+    ],
+    "search_query": "El valle de los caballos salvajes filetype:pdf"
+  },
+  "vanity_fair": {
+    "en": "Vanity Fair",
+    "es": "La feria de las vanidades",
+    "aliases": [
+      "La feria de las vanidades",
+      "Vanity Fair"
+    ],
+    "search_query": "La feria de las vanidades filetype:pdf"
+  },
+  "vehicle_maintenance_log_book": {
+    "en": "Vehicle Maintenance Log Book",
+    "es": "Libro de registro de mantenimiento de vehículos",
+    "aliases": [
+      "Libro de registro de mantenimiento de vehículos"
+    ],
+    "search_query": "Libro de registro de mantenimiento de vehículos filetype:pdf"
+  },
+  "veinte_poemas_de_amor_y_una_cancion_desesperada": {
+    "en": "Twenty Love Poems and a Song of Despair",
+    "es": "Veinte poemas de amor y una canción desesperada",
+    "aliases": [
+      "Veinte poemas de amor y una canción desesperada"
+    ],
+    "search_query": "Veinte poemas de amor y una canción desesperada filetype:pdf"
+  },
+  "victory": {
+    "en": "Victory",
+    "es": "Victoria",
+    "aliases": [
+      "Victoria"
+    ],
+    "search_query": "Victoria Joseph Conrad filetype:pdf"
+  },
+  "villains_disney_coloring_book": {
+    "en": "Villains Disney Coloring Book",
+    "es": "Libro para colorear de villanos de Disney",
+    "aliases": [
+      "Libro para colorear de villanos de Disney"
+    ],
+    "search_query": "Libro para colorear de villanos de Disney filetype:pdf"
+  },
+  "villette_a_novel": {
+    "en": "Villette",
+    "es": "Villette",
+    "aliases": [
+      "Villette"
+    ],
+    "search_query": "Villette filetype:pdf"
+  },
+  "vingt_ans_apres": {
+    "en": "Twenty Years After",
+    "es": "Veinte años después",
+    "aliases": [
+      "Veinte años después"
+    ],
+    "search_query": "Veinte años después filetype:pdf"
+  },
+  "vingt_mille_lieues_sous_les_mers": {
+    "en": "Twenty Thousand Leagues Under the Seas",
+    "es": "Veinte mil leguas de viaje submarino",
+    "aliases": [
+      "Veinte mil leguas de viaje submarino"
+    ],
+    "search_query": "Veinte mil leguas de viaje submarino filetype:pdf"
+  },
+  "virgils_eclogues_translated_into_english": {
+    "en": "Virgil's Eclogues",
+    "es": "Églogas",
+    "aliases": [
+      "Églogas",
+      "Las églogas de Virgilio"
+    ],
+    "search_query": "Églogas Virgilio filetype:pdf"
+  },
+  "vita_nuova": {
+    "en": "La Vita Nuova",
+    "es": "Vida nueva",
+    "aliases": [
+      "Vida nueva",
+      "La vida nueva"
+    ],
+    "search_query": "Vida nueva filetype:pdf"
+  },
+  "vokabelheft": {
+    "en": "Vocabulary Notebook",
+    "es": "Cuaderno de vocabulario",
+    "aliases": [
+      "Cuaderno de vocabulario"
+    ],
+    "search_query": "Cuaderno de vocabulario filetype:pdf"
+  },
+  "vol_de_nuit": {
+    "en": "Night Flight",
+    "es": "Vuelo nocturno",
+    "aliases": [
+      "Vuelo nocturno"
+    ],
+    "search_query": "Vuelo nocturno Saint-Exupery filetype:pdf"
+  },
+  "vom_kriege": {
+    "en": "On War",
+    "es": "De la guerra",
+    "aliases": [
+      "De la guerra",
+      "Vom Kriege"
+    ],
+    "search_query": "De la guerra Clausewitz filetype:pdf"
+  },
+  "voskresenie": {
+    "en": "Resurrection",
+    "es": "Resurrección",
+    "aliases": [
+      "Resurrección"
+    ],
+    "search_query": "Resurrección filetype:pdf"
+  },
+  "votes_and_proceedings_of_the_general_assembly_of_the_province_of_new_jersey": {
+    "en": "Votes and Proceedings of the General Assembly of the Province of New Jersey",
+    "es": "Votos y actas de la Asamblea General de la provincia de Nueva Jersey",
+    "aliases": [
+      "Votos y actas de la Asamblea General de la provincia de Nueva Jersey"
+    ],
+    "search_query": "Votos y actas de la Asamblea General de la provincia de Nueva Jersey filetype:pdf"
+  },
+  "voyage_au_centre_de_la_terre": {
+    "en": "Journey to the Center of the Earth",
+    "es": "Viaje al centro de la Tierra",
+    "aliases": [
+      "Viaje al centro de la Tierra"
+    ],
+    "search_query": "Viaje al centro de la Tierra filetype:pdf"
+  },
+  "voyage_out": {
+    "en": "The Voyage Out",
+    "es": "Fin de viaje",
+    "aliases": [
+      "Fin de viaje",
+      "La travesía"
+    ],
+    "search_query": "Fin de viaje filetype:pdf"
+  },
+  "walden": {
+    "en": "Walden",
+    "es": "Walden",
+    "aliases": [
+      "Walden",
+      "Walden o la vida en los bosques"
+    ],
+    "search_query": "Walden filetype:pdf"
+  },
+  "war_and_peace": {
+    "en": "War and Peace",
+    "es": "Guerra y paz",
+    "aliases": [
+      "Guerra y paz",
+      "La guerra y la paz"
+    ],
+    "search_query": "Guerra y paz filetype:pdf"
+  },
+  "waverley_or_tis_sixty_years_since": {
+    "en": "Waverley; or, 'Tis sixty years since",
+    "es": "Waverley",
+    "aliases": [
+      "Waverley",
+      "Waverley o hace sesenta años"
+    ],
+    "search_query": "Waverley filetype:pdf"
+  },
+  "what_katy_did": {
+    "en": "What Katy Did",
+    "es": "Katy",
+    "aliases": [
+      "Katy",
+      "Lo que hizo Katy",
+      "Las obras de Katy"
+    ],
+    "search_query": "Katy filetype:pdf"
+  },
+  "where_angels_fear_to_tread": {
+    "en": "Where Angels Fear to Tread",
+    "es": "Donde los ángeles no se aventuran",
+    "aliases": [
+      "Donde los ángeles no se aventuran",
+      "Donde los ángeles temen poner el pie"
+    ],
+    "search_query": "Donde los ángeles no se aventuran filetype:pdf"
+  },
+  "white_fang": {
+    "en": "White Fang",
+    "es": "Colmillo Blanco",
+    "aliases": [
+      "Colmillo Blanco"
+    ],
+    "search_query": "Colmillo Blanco filetype:pdf"
+  },
+  "whose_body": {
+    "en": "Whose Body?",
+    "es": "¿De quién es el cuerpo?",
+    "aliases": [
+      "¿De quién es el cuerpo?",
+      "El cadáver desconocido"
+    ],
+    "search_query": "¿De quién es el cuerpo? filetype:pdf"
+  },
+  "wild_animal_coloring_book": {
+    "en": "Wild Animal Coloring Book",
+    "es": "Libro para colorear de animales salvajes",
+    "aliases": [
+      "Libro para colorear de animales salvajes",
+      "Wild Animal Coloring Book"
+    ],
+    "search_query": "Libro para colorear de animales salvajes filetype:pdf"
+  },
+  "wildfire": {
+    "en": "Wildfire",
+    "es": "Fuego salvaje",
+    "aliases": [
+      "Fuego salvaje"
+    ],
+    "search_query": "Fuego salvaje filetype:pdf"
+  },
+  "winter_s_tale": {
+    "en": "The Winter's Tale",
+    "es": "Cuento de invierno",
+    "aliases": [
+      "Cuento de invierno",
+      "The Winter's Tale"
+    ],
+    "search_query": "Cuento de invierno filetype:pdf"
+  },
+  "with_her_in_ourland": {
+    "en": "With Her in Ourland",
+    "es": "Con ella en nuestra tierra",
+    "aliases": [
+      "Con ella en nuestra tierra"
+    ],
+    "search_query": "Con ella en nuestra tierra filetype:pdf"
+  },
+  "women_and_economics": {
+    "en": "Women and Economics",
+    "es": "La mujer y la economía",
+    "aliases": [
+      "La mujer y la economía",
+      "Mujeres y economía"
+    ],
+    "search_query": "La mujer y la economía filetype:pdf"
+  },
+  "women_in_love": {
+    "en": "Women in Love",
+    "es": "Mujeres enamoradas",
+    "aliases": [
+      "Mujeres enamoradas"
+    ],
+    "search_query": "Mujeres enamoradas filetype:pdf"
+  },
+  "wulf_the_saxon": {
+    "en": "Wulf the Saxon",
+    "es": "Wulf el sajón",
+    "aliases": [
+      "Wulf el sajón"
+    ],
+    "search_query": "Wulf el sajón filetype:pdf"
+  },
+  "wuthering_heights": {
+    "en": "Wuthering Heights",
+    "es": "Cumbres borrascosas",
+    "aliases": [
+      "Cumbres borrascosas"
+    ],
+    "search_query": "Cumbres borrascosas filetype:pdf"
+  },
+  "x_killer_jigsaw_sudoku": {
+    "en": "X-Killer Jigsaw Sudoku",
+    "es": "Sudoku X y Jigsaw",
+    "aliases": [
+      "Sudoku X y Jigsaw"
+    ],
+    "search_query": "Sudoku X filetype:pdf"
+  },
+  "x_men_coloring_book": {
+    "en": "X-Men Coloring Book",
+    "es": "Libro para colorear de X-Men",
+    "aliases": [
+      "Libro para colorear de X-Men",
+      "X-Men Colorear"
+    ],
+    "search_query": "X-Men libro para colorear filetype:pdf"
+  },
+  "x_y_z": {
+    "en": "X.Y.Z.",
+    "es": "X. Y. Z.",
+    "aliases": [
+      "X. Y. Z."
+    ],
+    "search_query": "X. Y. Z. filetype:pdf"
+  },
+  "xenocide": {
+    "en": "Xenocide",
+    "es": "Ender el xenocida",
+    "aliases": [
+      "Ender el xenocida",
+      "Xenocida"
+    ],
+    "search_query": "Ender el xenocida filetype:pdf"
+  },
+  "xerxes": {
+    "en": "Xerxes",
+    "es": "Jerjes",
+    "aliases": [
+      "Jerjes"
+    ],
+    "search_query": "Jerjes Jacob Abbott filetype:pdf"
+  },
+  "xi_xiang_ji": {
+    "en": "The Romance of the Western Chamber",
+    "es": "El romance del pabellón occidental",
+    "aliases": [
+      "El romance del pabellón occidental",
+      "Historia del pabellón occidental"
+    ],
+    "search_query": "El romance del pabellón occidental filetype:pdf"
+  },
+  "xi_you_ji": {
+    "en": "Journey to the West",
+    "es": "Viaje al Oeste",
+    "aliases": [
+      "Viaje al Oeste",
+      "Peregrinación al Oeste",
+      "Mono",
+      "El Rey Mono"
+    ],
+    "search_query": "Viaje al Oeste filetype:pdf"
+  },
+  "xpd": {
+    "en": "XPD",
+    "es": "XPD",
+    "aliases": [
+      "XPD"
+    ],
+    "search_query": "XPD Len Deighton filetype:pdf"
+  },
+  "you_only_live_twice": {
+    "en": "You Only Live Twice",
+    "es": "Sólo se vive dos veces",
+    "aliases": [
+      "Sólo se vive dos veces",
+      "Solo se vive dos veces"
+    ],
+    "search_query": "Solo se vive dos veces Ian Fleming filetype:pdf"
+  },
+  "young_goodman_brown": {
+    "en": "Young Goodman Brown",
+    "es": "El joven Goodman Brown",
+    "aliases": [
+      "El joven Goodman Brown"
+    ],
+    "search_query": "El joven Goodman Brown filetype:pdf"
+  },
+  "youth": {
+    "en": "Youth",
+    "es": "La juventud",
+    "aliases": [
+      "La juventud",
+      "Juventud",
+      "Youth"
+    ],
+    "search_query": "La juventud Leon Tolstoi filetype:pdf"
+  },
+  "youth_and_the_bright_medusa": {
+    "en": "Youth and the Bright Medusa",
+    "es": "La juventud y la medusa brillante",
+    "aliases": [
+      "La juventud y la medusa brillante",
+      "Youth and the bright Medusa"
+    ],
+    "search_query": "La juventud y la medusa brillante filetype:pdf"
+  },
+  "yummy": {
+    "en": "Yummy",
+    "es": "Yummy",
+    "aliases": [
+      "Yummy"
+    ],
+    "search_query": "Yummy Andy Rivera filetype:pdf"
+  },
+  "zadig": {
+    "en": "Zadig",
+    "es": "Zadig o El destino",
+    "aliases": [
+      "Zadig o El destino",
+      "Zadig"
+    ],
+    "search_query": "Zadig o El destino filetype:pdf"
+  },
+  "zahradnikuv_rok": {
+    "en": "The Gardener's Year",
+    "es": "El año del hortelano",
+    "aliases": [
+      "El año del hortelano",
+      "El año del jardinero"
+    ],
+    "search_query": "El año del hortelano filetype:pdf"
+  },
+  "zanoni": {
+    "en": "Zanoni",
+    "es": "Zanoni",
+    "aliases": [
+      "Zanoni"
+    ],
+    "search_query": "Zanoni filetype:pdf"
+  },
+  "zanzibar": {
+    "en": "Zanzibar",
+    "es": "Zanzíbar",
+    "aliases": [
+      "Zanzíbar",
+      "Zanzibar: City, Island, and Coast"
+    ],
+    "search_query": "Zanzíbar filetype:pdf"
+  },
+  "zapiski_okhotnika": {
+    "en": "A Sportsman's Sketches",
+    "es": "Memorias de un cazador",
+    "aliases": [
+      "Memorias de un cazador",
+      "Relatos de un cazador"
+    ],
+    "search_query": "Memorias de un cazador filetype:pdf"
+  },
+  "zazie_dans_le_metro": {
+    "en": "Zazie in the Metro",
+    "es": "Zazie en el metro",
+    "aliases": [
+      "Zazie en el metro"
+    ],
+    "search_query": "Zazie en el metro filetype:pdf"
+  },
+  "zen_and_the_art_of_motorcycle_maintenance": {
+    "en": "Zen and the Art of Motorcycle Maintenance",
+    "es": "Zen y el arte del mantenimiento de la motocicleta",
+    "aliases": [
+      "Zen y el arte del mantenimiento de la motocicleta"
+    ],
+    "search_query": "Zen y el arte del mantenimiento de la motocicleta filetype:pdf"
+  },
+  "zert": {
+    "en": "The Joke",
+    "es": "La broma",
+    "aliases": [
+      "La broma"
+    ],
+    "search_query": "La broma filetype:pdf"
+  },
+  "ziska_the_problem_of_a_wicked_soul": {
+    "en": "Ziska: The Problem of a Wicked Soul",
+    "es": "Ziska",
+    "aliases": [
+      "Ziska"
+    ],
+    "search_query": "Ziska filetype:pdf"
+  },
+  "zivilgesetzbuch": {
+    "en": "Swiss Civil Code",
+    "es": "Código Civil suizo",
+    "aliases": [
+      "Código Civil suizo"
+    ],
+    "search_query": "Código Civil suizo filetype:pdf"
+  },
+  "zivot_je_jinde": {
+    "en": "Life Is Elsewhere",
+    "es": "La vida está en otra parte",
+    "aliases": [
+      "La vida está en otra parte"
+    ],
+    "search_query": "La vida está en otra parte filetype:pdf"
+  },
+  "zniewolony_umys": {
+    "en": "The Captive Mind",
+    "es": "El pensamiento cautivo",
+    "aliases": [
+      "El pensamiento cautivo"
+    ],
+    "search_query": "El pensamiento cautivo filetype:pdf"
+  },
+  "zoya": {
+    "en": "Zoya",
+    "es": "Zoya",
+    "aliases": [
+      "Zoya"
+    ],
+    "search_query": "Zoya filetype:pdf"
+  },
+  "zukunft_einer_illusion": {
+    "en": "The Future of an Illusion",
+    "es": "El porvenir de una ilusión",
+    "aliases": [
+      "El porvenir de una ilusión"
+    ],
+    "search_query": "El porvenir de una ilusión filetype:pdf"
+  },
+  "zuleika_dobson_or_an_oxford_love_story": {
+    "en": "Zuleika Dobson",
+    "es": "Zuleika Dobson",
+    "aliases": [
+      "Zuleika Dobson"
+    ],
+    "search_query": "Zuleika Dobson filetype:pdf"
+  },
+  "zum_ewigen_frieden": {
+    "en": "Perpetual Peace",
+    "es": "La paz perpetua",
+    "aliases": [
+      "La paz perpetua",
+      "Sobre la paz perpetua"
+    ],
+    "search_query": "La paz perpetua filetype:pdf"
+  },
+  "zur_farbenlehre": {
+    "en": "Theory of Colours",
+    "es": "Teoría de los colores",
+    "aliases": [
+      "Teoría de los colores"
+    ],
+    "search_query": "Teoría de los colores filetype:pdf"
+  },
+  "zur_psychopathologie_des_alltagslebens_the_psychopathology_of_everyday_life": {
+    "en": "The Psychopathology of Everyday Life",
+    "es": "Psicopatología de la vida cotidiana",
+    "aliases": [
+      "Psicopatología de la vida cotidiana"
+    ],
+    "search_query": "Psicopatología de la vida cotidiana filetype:pdf"
+  }
+}

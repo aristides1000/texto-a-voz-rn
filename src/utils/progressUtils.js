@@ -2,6 +2,115 @@ import { BOOK_PROGRESS_KEY } from '../config/constants';
 
 export const PROGRESS_TOTAL_SEGMENTS = 100;
 
+// Capa en memoria sincronizada con AsyncStorage (y fallback a localStorage en web/tests)
+let memoryProgressCache = null;
+let asyncStorageInstance = undefined;
+
+function getAsyncStorage() {
+  if (asyncStorageInstance !== undefined) return asyncStorageInstance;
+  try {
+    // Carga perezosa para no romper tests en entorno Node sin mock nativo
+    const mod = require('@react-native-async-storage/async-storage');
+    asyncStorageInstance = mod?.default || mod || null;
+  } catch {
+    asyncStorageInstance = null;
+  }
+  return asyncStorageInstance;
+}
+
+function readLocalStorageRaw(key) {
+  try {
+    if (typeof localStorage !== 'undefined' && typeof localStorage.getItem === 'function') {
+      return localStorage.getItem(key);
+    }
+  } catch {
+    // Ignorar errores de acceso a localStorage
+  }
+  return null;
+}
+
+function writeLocalStorageRaw(key, value) {
+  try {
+    if (typeof localStorage !== 'undefined' && typeof localStorage.setItem === 'function') {
+      localStorage.setItem(key, value);
+    }
+  } catch {
+    // Ignorar errores de escritura en localStorage
+  }
+}
+
+function cloneMap(obj) {
+  return obj && typeof obj === 'object' ? { ...obj } : {};
+}
+
+export async function hydrateBookProgress() {
+  const storage = getAsyncStorage();
+  if (storage && typeof storage.getItem === 'function') {
+    try {
+      const raw = await storage.getItem(BOOK_PROGRESS_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          memoryProgressCache = parsed;
+          return cloneMap(parsed);
+        }
+      }
+    } catch {
+      // Continuar con fallback en memoria/localStorage
+    }
+  }
+
+  const localRaw = readLocalStorageRaw(BOOK_PROGRESS_KEY);
+  if (localRaw) {
+    try {
+      const parsed = JSON.parse(localRaw);
+      if (parsed && typeof parsed === 'object') {
+        memoryProgressCache = parsed;
+        return cloneMap(parsed);
+      }
+    } catch {
+      // JSON inválido
+    }
+  }
+
+  memoryProgressCache = memoryProgressCache || {};
+  return cloneMap(memoryProgressCache);
+}
+
+export function setMemoryBookProgress(progressMap) {
+  memoryProgressCache = progressMap && typeof progressMap === 'object' ? { ...progressMap } : {};
+}
+
+export function resetMemoryBookProgress() {
+  memoryProgressCache = null;
+}
+
+export async function readStorageItem(key) {
+  const storage = getAsyncStorage();
+  if (storage && typeof storage.getItem === 'function') {
+    try {
+      const raw = await storage.getItem(key);
+      if (raw !== null && raw !== undefined) return raw;
+    } catch {
+      // Fallback a localStorage
+    }
+  }
+  return readLocalStorageRaw(key);
+}
+
+export async function writeStorageItem(key, value) {
+  const serialized = typeof value === 'string' ? value : JSON.stringify(value);
+  writeLocalStorageRaw(key, serialized);
+  const storage = getAsyncStorage();
+  if (storage && typeof storage.setItem === 'function') {
+    try {
+      await storage.setItem(key, serialized);
+    } catch {
+      // Ignorar si AsyncStorage no está disponible (ej. tests)
+    }
+  }
+}
+
 export function getBookProgressKey(book) {
   if (!book) return '';
   if (book.id) return String(book.id).trim();
@@ -21,10 +130,17 @@ export function getBookProgressKey(book) {
 
 export function loadAllBookProgress() {
   try {
-    const raw = localStorage.getItem(BOOK_PROGRESS_KEY);
-    return raw ? JSON.parse(raw) : {};
+    const localRaw = readLocalStorageRaw(BOOK_PROGRESS_KEY);
+    if (localRaw) {
+      const parsed = JSON.parse(localRaw);
+      if (parsed && typeof parsed === 'object') {
+        memoryProgressCache = parsed;
+        return cloneMap(parsed);
+      }
+    }
+    return cloneMap(memoryProgressCache);
   } catch {
-    return {};
+    return cloneMap(memoryProgressCache);
   }
 }
 
@@ -68,6 +184,10 @@ export function getSegmentIndexForOffset(offset, totalLength, totalSegments) {
   return Math.min(totalSegments - 1, Math.floor((safe / totalLength) * totalSegments));
 }
 
+/**
+ * @param {any} entry
+ * @param {number | null} [totalLengthOverride]
+ */
 export function computeProgressMetrics(entry, totalLengthOverride = null) {
   const totalLength = Number(totalLengthOverride ?? entry?.totalLength ?? 0);
   const totalSegments =
@@ -128,7 +248,17 @@ export function saveBookProgressEntry(key, patch = {}) {
     };
 
     all[key] = next;
-    localStorage.setItem(BOOK_PROGRESS_KEY, JSON.stringify(all));
+    memoryProgressCache = all;
+    const serialized = JSON.stringify(all);
+    writeLocalStorageRaw(BOOK_PROGRESS_KEY, serialized);
+
+    const storage = getAsyncStorage();
+    if (storage && typeof storage.setItem === 'function') {
+      Promise.resolve(storage.setItem(BOOK_PROGRESS_KEY, serialized)).catch(() => {
+        // Silencioso en caso de error de persistencia nativa
+      });
+    }
+
     return next;
   } catch {
     return null;
